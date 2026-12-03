@@ -1,0 +1,3 @@
+# مواردی که هنوز نامطمئن‌اند ([؟])
+
+- `mMqfaeiIIDw` سطر 83: … talked about وَمَا يُدْرِيكَ لَعَلَّهُ يَذَّكَّرَ[؟] we talked about this, that it…

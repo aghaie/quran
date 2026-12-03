@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.DS_Store
+*.log
+audio/
+video/
+method/ext/lexicon.sqlite
+method/ext/bdb.xml
+method/ext/strong.xml
+method/ext/hadith/
+method/ext/tafsir/*.jsonl
+method/ext/tafsir/*.jsonl
+method/readings/candidates/

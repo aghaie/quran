@@ -1,0 +1,13 @@
+"""Lane's Lexicon (لسان‌العرب، تاج‌العروس، صحاح… به انگلیسی). منبعِ لغتِ کلاسیک: شاهد است، نه داور (P5).
+  python3 method/ext/lane.py رود            همهٔ مدخل‌های ریشه
+  python3 method/ext/lane.py رود راود       فقط مدخل‌هایی که این واژه در سرواژه دارند"""
+import sqlite3, re, sys, os, html
+db = sqlite3.connect(os.path.join(os.path.dirname(__file__), 'lexicon.sqlite'))
+def text(x):
+    x = re.sub(r'<[^>]+>', ' ', x); return re.sub(r'\s+', ' ', html.unescape(x)).strip()
+def lookup(root, word=None, n=4000):
+    root = re.sub('[أإآ]', 'ا', root)  # Lane ریشه را بی‌همزه نگه می‌دارد (اسف، نه أسف)
+    rows = db.execute('select word, xml from entry where root=? order by nodenum', (root,)).fetchall()
+    return [(w, text(x)[:n]) for w, x in rows if not word or (w and word in w)]
+if __name__ == '__main__':
+    for w, t in lookup(*sys.argv[1:3]): print(f'## {w}\n{t}\n')

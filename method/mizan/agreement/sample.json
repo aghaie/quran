@@ -1,0 +1,218 @@
+[
+ {
+  "lem": "بَطْن",
+  "root": "بطن",
+  "verses": 17,
+  "stratum": "ظن قوی",
+  "stored_label": "ظن قوی",
+  "stored_reading": "شکم، درونِ تن که خوراک و جنین در آن است",
+  "group": "A"
+ },
+ {
+  "lem": "طَيْر",
+  "root": "طير",
+  "verses": 17,
+  "stratum": "علم",
+  "stored_label": "علم",
+  "stored_reading": "پرنده، در آیه‌های روشن (۱۶:۷۹، ۶۷:۱۹، ۶:۳۸)",
+  "group": "B"
+ },
+ {
+  "lem": "سَلَّمَ",
+  "root": "سلم",
+  "verses": 6,
+  "stratum": "ظن",
+  "stored_label": "ظن",
+  "stored_reading": "سپردن: چیزی را به کسی دادن، یا خود را به حکمی سپردن",
+  "group": "A"
+ },
+ {
+  "lem": "أَفْضَى",
+  "root": "فضو",
+  "verses": 1,
+  "stratum": "پایین",
+  "stored_label": "ظن ضعیف",
+  "stored_reading": "رسیدن و پیوستنِ یکی به دیگری (میانِ زن و شوهر)",
+  "group": "B"
+ },
+ {
+  "lem": "أَزْلام",
+  "root": "زلم",
+  "verses": 2,
+  "stratum": "ظن",
+  "stored_label": "ظن",
+  "stored_reading": "چیزهایی که با آن ‹استقسام› می‌کنند (بهره و بخش را می‌جویند)؛ پلیدی از کارِ شیطان، کنارِ خمر و میسر و انصاب",
+  "group": "A"
+ },
+ {
+  "lem": "سائِبَة",
+  "root": "سيب",
+  "verses": 1,
+  "stratum": "پایین",
+  "stored_label": "ناشناخته",
+  "stored_reading": "یکی از چهار نامی که کافران گذاشتند و به دروغ به الله نسبت دادند؛ خودِ آن چیز در قرآن وصف نشده",
+  "group": "B"
+ },
+ {
+  "lem": "وُسْطَى",
+  "root": "وسط",
+  "verses": 1,
+  "stratum": "ظن",
+  "stored_label": "ظن",
+  "stored_reading": "میانه و برترین؛ اینکه کدام صلاة است در قرآن نیامده",
+  "group": "A"
+ },
+ {
+  "lem": "بُشِّرَ",
+  "root": "بشر",
+  "verses": 37,
+  "stratum": "ظن قوی",
+  "stored_label": "ظن قوی",
+  "stored_reading": "خبر دادن، بیشتر خبرِ خوش، گاه خبرِ عذاب",
+  "group": "B"
+ },
+ {
+  "lem": "صالِحَة",
+  "root": "صلح",
+  "verses": 61,
+  "stratum": "ظن",
+  "stored_label": "ظن",
+  "stored_reading": "کارهای درست و شایسته، وارونهٔ سیئات و فساد در زمین",
+  "group": "A"
+ },
+ {
+  "lem": "إِسْحاق",
+  "root": "",
+  "verses": 16,
+  "stratum": "علم",
+  "stored_label": "علم",
+  "stored_reading": "نامِ پسرِ ابراهیم، پدرِ یعقوب",
+  "group": "B"
+ },
+ {
+  "lem": "ماتَ",
+  "root": "موت",
+  "verses": 38,
+  "stratum": "ظن قوی",
+  "stored_label": "ظن قوی",
+  "stored_reading": "مردن، پایانِ زندگی؛ وارونهٔ زنده شدن",
+  "group": "A"
+ },
+ {
+  "lem": "كَوْثَر",
+  "root": "كثر",
+  "verses": 1,
+  "stratum": "پایین",
+  "stored_label": "ناشناخته",
+  "stored_reading": "ناشناخته از قرآن (تک‌کاربرد)",
+  "group": "B"
+ },
+ {
+  "lem": "بَشَر",
+  "root": "بشر",
+  "verses": 37,
+  "stratum": "علم",
+  "stored_label": "علم",
+  "stored_reading": "آدمیِ تن‌دار و میرا که از گِل و آب آفریده شده، می‌خورد و می‌آشامد، و در برابرِ فرشته است",
+  "group": "A"
+ },
+ {
+  "lem": "ضَرَبَ",
+  "root": "ضرب",
+  "verses": 51,
+  "stratum": "پایین",
+  "stored_label": "ظن ضعیف",
+  "stored_reading": "نهادن و زدنِ چیزی بر یا در چیزی (عصا بر سنگ، ذلت بر قوم، راه در دریا، پا در زمین)",
+  "group": "B"
+ },
+ {
+  "lem": "اسْتَوَى",
+  "root": "سوي",
+  "verses": 33,
+  "stratum": "ظن",
+  "stored_label": "ظن",
+  "stored_reading": "راست و برابر شدن؛ به حالِ تمام رسیدن، یا بر چیزی استوار نشستن",
+  "group": "A"
+ },
+ {
+  "lem": "حَكِيم",
+  "root": "حكم",
+  "verses": 97,
+  "stratum": "پایین",
+  "stored_label": "ظن ضعیف",
+  "stored_reading": "دارای حکمت؛ کسی که کار را استوار و بجا می‌نهد",
+  "group": "B"
+ },
+ {
+  "lem": "أَبْيَض",
+  "root": "بيض",
+  "verses": 8,
+  "stratum": "علم",
+  "stored_label": "علم",
+  "stored_reading": "رنگِ سفید",
+  "group": "A"
+ },
+ {
+  "lem": "صَلْد",
+  "root": "صلد",
+  "verses": 1,
+  "stratum": "ظن",
+  "stored_label": "ظن",
+  "stored_reading": "برهنه و سخت، بی‌خاک، پس از رفتنِ خاک",
+  "group": "B"
+ },
+ {
+  "lem": "نِساء",
+  "root": "نسو",
+  "verses": 53,
+  "stratum": "علم",
+  "stored_label": "علم",
+  "stored_reading": "زنان",
+  "group": "A"
+ },
+ {
+  "lem": "راعِ",
+  "root": "رعي",
+  "verses": 2,
+  "stratum": "ظن قوی",
+  "stored_label": "ظن قوی",
+  "stored_reading": "پاس‌داشتن و نگه‌داشتنِ کسی یا چیزی",
+  "group": "B"
+ },
+ {
+  "lem": "ماكِر",
+  "root": "مكر",
+  "verses": 2,
+  "stratum": "ظن قوی",
+  "stored_label": "ظن قوی",
+  "stored_reading": "نقشه‌چینِ پنهان؛ «خير الماكرين» وصفِ خداست",
+  "group": "A"
+ },
+ {
+  "lem": "قِسِّيس",
+  "root": "قسس",
+  "verses": 1,
+  "stratum": "پایین",
+  "stored_label": "ناشناخته",
+  "stored_reading": "گروهی از «الذين قالوا إنا نصارى»، کنارِ رهبانان، که گردن‌کشی نمی‌کنند",
+  "group": "B"
+ },
+ {
+  "lem": "مَرْوَة",
+  "root": "مرو",
+  "verses": 1,
+  "stratum": "علم",
+  "stored_label": "علم",
+  "stored_reading": "نامِ دیگری از آن دو؛ چیستی‌اش نیامده",
+  "group": "A"
+ },
+ {
+  "lem": "حَيْث",
+  "root": "حيث",
+  "verses": 29,
+  "stratum": "ظن قوی",
+  "stored_label": "ظن قوی",
+  "stored_reading": "جایی که، هر جا که",
+  "group": "B"
+ }
+]

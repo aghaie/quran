@@ -1,0 +1,266 @@
+# جاهایی که استاد نظرش را عوض یا اصلاح کرده (132)
+
+- 2020-05-04 `MH-nXA9ZFIw [0:06:46]` WAS PROPHET MUHAMMAD ILLITERATE? (SURPRISE ANSWER)
+  - تعبیر رایج «امّی = بی‌سواد» را اصلاح کرد؛ «امّی» در قرآن یعنی بی‌آشنایی با کتاب‌های قبلی.
+- 2020-05-06 `jJisJD0eQHg [0:05:34]` WHAT WAS MOSES' GREATEST MIRACLE THAT STUNNED PHARAOH? EXCLUSIVE DISCO
+  - ابتدا «أتوكأ» را تکیه دادن گرفته بود؛ با بررسی ریشه به «بستن» رسید.
+- 2020-05-06 `jJisJD0eQHg [0:10:04]` WHAT WAS MOSES' GREATEST MIRACLE THAT STUNNED PHARAOH? EXCLUSIVE DISCO
+  - معنای درخشش دست را رها کرد و «بیضاء» را خالص و اصلی گرفت.
+- 2020-05-06 `jJisJD0eQHg [0:09:33]` WHAT WAS MOSES' GREATEST MIRACLE THAT STUNNED PHARAOH? EXCLUSIVE DISCO
+  - دست طه ۲۲ را ابتدا دست راست فرض می‌کرد؛ با بازبینی طه ۱۷ آن را دست چپ گرفت.
+- 2020-05-09 `qTJ2Cm6znkA [0:04:03]` WHY did Jacob instruct his sons to 'Enter Through Multiple Doors'?
+  - ترجمهٔ «بازگرداندن برادر» را اصلاح کرد؛ منظور آوردن یوسف است.
+- 2021-05-04 `0X04Fo9wr5M [0:01:05]` 365 possible Laylatul Qadr (Not just one)
+  - سی سال شب قدر را به‌صورت یک شب معین تدریس کرده بود؛ اکنون آن را بازبینی کرده است
+- 2021-05-16 `BCUIQikPIyY [0:07:13]` Are there 72 Virgins in Paradise? Hoor in the Quran
+  - ترجمهٔ «pious» برای متقین را «کلی» می‌داند و آن را به «منضبط در به‌کارگیری روش» تغییر می‌دهد
+- 2021-05-21 `noBa4w76O58 [0:16:47]` Will God Expose his Leg? Why Queen of Sheba Visited Solomon?
+  - پیش‌تر هدهد را پرنده می‌دانست؛ اکنون می‌گوید الطير و الهدهد پرنده نیستند و شخصیت‌اند
+- 2021-05-24 `lVm1g6PZVu4 [1:00:45]` What was the dream of Joseph (Yusuf) in Quran? And the dream interpret
+  - سی سال داستان یوسف را به روایت اشتباه تدریس کرده بود؛ پس از بیماری سه‌هفته‌ای آن را اصلاح کرد و از «ممکن است اشتباه کرده باشم» سخن گفت
+- 2021-06-09 `f_k-Kv56KB8 [0:50:39]` YT57 Surah Al-Kahf (Surah 18): Who was Zul Qarnayn? What is Wahy? Purp
+  - ترجمهٔ «منه» از «گزارشی دربارهٔ او» به «از طریق او» تصحیح شد
+- 2021-06-09 `f_k-Kv56KB8 [0:13:46]` YT57 Surah Al-Kahf (Surah 18): Who was Zul Qarnayn? What is Wahy? Purp
+  - «به نظرش آمد» (عين حمئة) به «خورشید غروب می‌کند» تصحیح شد، با استناد به ۲۷:۴۴
+- 2021-06-09 `f_k-Kv56KB8 [1:01:39]` YT57 Surah Al-Kahf (Surah 18): Who was Zul Qarnayn? What is Wahy? Purp
+  - «روح» از «جان» به «پیام» تصحیح شد
+- 2021-06-09 `f_k-Kv56KB8 [0:56:59]` YT57 Surah Al-Kahf (Surah 18): Who was Zul Qarnayn? What is Wahy? Purp
+  - «وحی = مکانیزم نزول» رد شد؛ وحی دستور ویژه است
+- 2021-06-30 `1V_xiGcv3Ho [0:48:15]` What is the coming promise mentioned in Surah Abasa (ch. 80) - Is it a
+  - پیش‌تر گفته بود روش برای «باز کردن رمز متن» است؛ اکنون می‌گوید روش اصلاً برای متن نیست و برای کار روی خود است، و آن تعبیر قبلی را ساده‌سازی می‌داند
+- 2021-09-09 `eGS8COmntl4 [0:19:30]` Did Muhammad(S) challenge Jewish rabbis using their secret locution? Q
+  - ۲:۳۰ پیش‌تر پرسش فرشتگان خوانده شده بود؛ اکنون چالش بازپرسانه است و تعبیر خلیفه بازتعریف شد
+- 2021-09-09 `eGS8COmntl4 [0:30:04]` Did Muhammad(S) challenge Jewish rabbis using their secret locution? Q
+  - داستان یوسف با بیست سال کار قبلی کنار گذاشته و از نو خوانده شد
+- 2021-09-19 `qp-89JSbH7c [0:40:26]` Who(or What)is Iblees?What is Jinn? ādam’s Zawj in Al-Baqarah 2:35?Wha
+  - تفسیر «ابلیس از آتش ساخته شده» را از آتش فیزیکی به «روشنایی ساختگی انسان» تغییر داد و گفت ابلیس بازتعریف شده است
+- 2021-10-29 `tyI1QKJgrSs` YT78 Were Muslims duped into cursing each other for 1400 years, using 
+  - استاد می‌گوید خودش پیش‌تر «اللهمّ» می‌گفت و پس از حدود یک ماه تمرین با «ربّنا» تغییر کرد؛ روش را در زندگی خود آزموده است
+- 2021-11-05 `yvXfpP5C6Lo [0:12:48]` YT79 Frequently Asked Questions about Avoiding Allahumma
+  - دعای سیدالاستغفار را پیش‌تر دوست داشت؛ پس از دیدن «أبوء» در قرآن، آن را دیگر به کار نمی‌برد
+- 2021-11-28 `PcHG3jqtZE8 [1:11:29]` YT82 Interpretation of Ayatul Kursi. Did Solomon Slaughter his horses?
+  - آموزهٔ بیست‌سالهٔ خود دربارهٔ شفاعت را «اشتباه» خواند و گفت نباید به شفاعت هیچ‌کس، حتی استاد یا ولی، تکیه کرد
+- 2021-12-04 `mf6A5RF9JeE [0:55:58]` YT83 Zakaryia and his Son, Yahya. Part 1 of the series 3issa, Son of M
+  - ترجمهٔ ۱۹:۱۰ را «ناقص و نادرست» اعلام کرد و اصلاح را به قسمت بعد موکول کرد
+- 2021-12-10 `B_l4PB37URo [0:31:31]` YT84 Were Jesus and Yahya (John) brothers from same mother & father? W
+  - گوینده اعتراف می‌کند که ۲۰ سال خودش روایت‌های نادرست دربارهٔ گهوارهٔ عیسی را تبلیغ می‌کرد و پس از تأمل آن‌ها را کنار گذاشت.
+- 2021-12-10 `B_l4PB37URo [0:42:30]` YT84 Were Jesus and Yahya (John) brothers from same mother & father? W
+  - گوینده ترجمهٔ رایج «عاقر» و «عتیا» را «ترجمهٔ نادرست» می‌خواند و ترجمهٔ خود (پین‌شده و افراط تکبر بزرگان) را جایگزین می‌کند؛ به بخش یک ویدئو برای جزئیات ارجاع می‌دهد.
+- 2022-01-01 `QNIo84Ln5uk [0:33:51]` Dr Hany responds to Farid (An immature lying schoolyard bully): A Poli
+  - اصلاح سوءبرداشت: locution به معنای همان تلفظ نیست و هیچ‌جا نگفته که چنین است
+- 2022-01-01 `QNIo84Ln5uk [0:23:51]` Dr Hany responds to Farid (An immature lying schoolyard bully): A Poli
+  - در مورد آدم: نگفته که آدم همیشه پیامبر ماست؛ فقط در یک بند (۲:۳۵) چنین است
+- 2022-02-12 `My4SCYeTYw4 [0:14:54]` Does the Quran Talk about Jesus’s Crucifixion? What was Jesus to Muḥam
+  - اعلام کرد که پیش‌تر نگفته بود عیسی برابر محمد است؛ رابطه را تعمداً تعریف‌نشده گذاشته بود
+- 2022-04-03 `0uiUaf0I69Q [0:03:44]` YT97 Story of Joseph (Yussuf) Part 4 - Was Yussuf Thrown into a Well? 
+  - ترجمهٔ ۱۲:۱۵ از «در قعر چاه» (بخش قبلی) به «در میان بردگان گمشده/بریده» تغییر یافت؛ «جُبّ» دیگر چاه نیست
+- 2022-04-05 `4S9ceWeEk4I [0:03:39]` YT99 Story of Joseph (Yussuf) Part 6 - Did Yussuf want to buy his brot
+  - ترجمهٔ ۱۲:۱۰ را نسبت به ویدئوی پیشین (YT98) اصلاح کرد؛ «در ته چاه» به «میان بردگان فراموش‌شده» تغییر یافت و از شنوندگان خواست یادداشت‌ها را اصلاح کنند
+- 2022-04-07 `A07ezmVhUns [0:10:16]` YT101 Story of Joseph (Yussuf) Part 8 - Learning to Overcome Sunk Cost
+  - در ۱۲:۶۵ «کیل بعیر» (نسخهٔ قبلی: بار یک شتر) به «تجارت در برابر بعرهٔ خشک‌شده» تغییر یافت
+- 2022-04-08 `oytY3HipqsQ [0:09:06]` YT102 Story of Joseph (Yussuf) Part 9 - How Wahy (Enjoinment) was done
+  - ایدهٔ ورود جداگانه از یوسف بود، نه یعقوب؛ پیش‌تر یعقوب را طراح دانسته بود
+- 2022-04-09 `pC3aR_yrEJ4 [0:21:56]` YT103 Story of Joseph (Yussuf) Part 10 - Evidence of how misdirection,
+  - پیش‌تر گفته شد یوسف جام را از طریق خدمتکاران پنهان کرد؛ در این ویدئو پنهان‌کننده و اعلام‌کننده هر دو از برادران دانسته شدند
+- 2022-04-10 `1znIP_d_g98 [0:04:45]` YT104 Story of Joseph (Yussuf) Part 11 - The Brothers Win a Round, For
+  - کسی که جام را پنهان کرد، از برادران بود؛ پیش‌تر یوسف گفته شده بود
+- 2022-04-14 `-DRrAyB0MIU [0:04:27]` YT108 Story of Joseph (Yussuf) Part 15 - The Unspoken Fact that Underl
+  - پیش‌تر اجتباء را کمتر باز کرده بود؛ اکنون آن را به تبتل و خاموشی پیوند می‌دهد (تعمیق، نه نقض)
+- 2022-04-16 `2rqcuKnrw8s [0:08:59]` YT110 Story of Joseph (Yussuf) Part 17 - Yussuf Finally Reveals Himsel
+  - در تفسیرهای پیشین برادران در سفر سوم پشیمان و صادق دیده می‌شدند؛ استاد این را اصلاح می‌کند و می‌گوید پشیمانی‌شان واقعی نبود
+- 2022-04-19 `IjuqcUkkw3s [0:15:11]` YT113 Story of Joseph (Yussuf) Part 20 - Major Insights from Verses 12
+  - به «عرش» معنای قوهٔ مجریه را افزود، علاوه بر جهان‌بینی، و گفت معنای تازه‌ای وارد کرده است
+- 2022-04-19 `IjuqcUkkw3s [0:19:53]` YT113 Story of Joseph (Yussuf) Part 20 - Major Insights from Verses 12
+  - ترجمهٔ سنتی «آتی» به «دادن» (مانند دادن زکات) را نادرست خواند
+- 2022-04-20 `tA90fgotQL8 [0:48:27]` YT114 Story of Joseph (Yussuf) Part 21 - Was Yussuf used as a Spy Agai
+  - اعتراف کرد که تعبیر «اتخذ» را در کلاس‌های پیشین (۲۰ تا ۲۵ سال) اشتباه آموزش داده و اکنون خوانش دیگری ارائه می‌دهد
+- 2022-04-21 `E5yPxpjvkug [0:16:19]` YT115 Story of Joseph (Yussuf) Part 22 - Yussuf Escapes an Murder Atte
+  - در آغاز گفت سه آیه (۱۲:۲۴-۲۶) را پوشش می‌دهد؛ اصلاح کرد که فقط دو آیه (۱۲:۲۴-۲۵) است
+- 2022-04-22 `4DKKmvHJXcs [0:04:22]` YT116 Story of Joseph (Yussuf) Part 23 - Surprising Identity of Witnes
+  - گفت در چند ماه گذشته برخی دیدگاه‌هایش دربارهٔ جزئیات داستان یوسف را تغییر داده؛ جزئیات قابل بهبودند، کلیت داستان نه
+- 2022-04-25 `jALTUZdR1Bg [0:05:43]` YT118 Story of Joseph (Yussuf) Part 25 - How Yussuf Was Forced to Reve
+  - در بخش ۲۴ گفته بود نمی‌داند یوسف از قطع حمایت زنان خبر داشت یا نه؛ اکنون استدلال می‌کند که یوسف می‌دانست و در تدوین راهبرد دخیل بود
+- 2022-04-29 `AQQEEBl3aRo [0:16:57]` Story of Joseph (Yussuf) Part 28- Why Following The Majority is NOT Ne
+  - استاد می‌گوید دو تفسیر قسمت قبل را در قسمت بعد تغییر داده و از شنونده خواسته فهم قبلی را کنار بگذارد
+- 2022-04-29 `AQQEEBl3aRo [0:17:58]` Story of Joseph (Yussuf) Part 28- Why Following The Majority is NOT Ne
+  - بعضی جزئیات ممکن است نیاز به بهبود داشته باشد، ولی طرح کلی سوره محکم است
+- 2022-04-30 `AT5w3rel7jM [0:23:32]` Story of Joseph (Yussuf) Part 30 - Premonitions re. Life of Muhammad a
+  - پیامبر زمان فتح نهایی را از سوره یوسف حدس زد و اشتباه کرد؛ برگشت به مدینه و منتظر ماند
+- 2022-04-30 `uDRA__gPEFo [0:03:53]` Story of Joseph (Yussuf) Part 29 - Major Lessons Learned From Surah Yu
+  - گفته ۲۵ سال سوره یوسف را غلط آموزش داده بود
+- 2022-04-30 `uDRA__gPEFo [0:17:28]` Story of Joseph (Yussuf) Part 29 - Major Lessons Learned From Surah Yu
+  - گفته دو تفسیر قبلی را در قسمت بعد تغییر داده و از شنونده خواسته آن‌ها را کنار بگذارد
+- 2022-04-30 `uDRA__gPEFo [1:06:57]` Story of Joseph (Yussuf) Part 29 - Major Lessons Learned From Surah Yu
+  - گفته نسخهٔ بعدی تفسیرش ممکن است بهتر باشد؛ روش در حال تغییر است
+- 2022-05-21 `cmO7IwILCQk [0:07:48]` YT124 Al-Mahdi As Described and Foretold in the Quran - Surah Ar-Ruum 
+  - پیش‌تر نسبت به «مهدی» بسیار شکاک بود و با دیدن شواهد قرآنی نظرش تغییر کرد
+- 2022-06-10 `rJmtvvhPeOk [0:45:26]` YT127 The Moon Splitting claims according to the Quran. Irrefutable ev
+  - در ۵۴:۶ ابتدا وقف تام گذاشت و سپس گفت باید ویرگول باشد و به آن برگشت
+- 2022-07-06 `HEZQoDWcElI [0:13:04]` Who is the Piercing Star?
+  - خوانش پیشین «و ما أدراک» به‌عنوان «چه کسی تو را آموخت» کنار گذاشته شد؛ «ما» نافیه است و جمله جداست
+- 2022-07-22 `AmiePi14daQ [0:32:05]` YT131 Surah 82 and Surah 84. Two Surahs that expose more about the new
+  - در ابتدا «انشقت» را «شکافته شد» خوانده بود؛ پس از سنجش کاربرد قرآنی ریشه، معنای «دشواری و چالش» را پذیرفت.
+- 2022-08-05 `lbeTCXscDOI [0:48:42]` Why the Quran's 6 Days of Creation have nothing to do with the Bible's
+  - پیش‌تر محمد = اسماعیل (دورهٔ چهارم) گفته شده بود؛ اکنون تعریف گسترش می‌یابد: محمد در دورهٔ چهارم (اسماعیل) و پنجم (رسول قرآن) است؛ گفته‌های قبلی غلط نبودند، فقط افزوده شدند
+- 2022-08-13 `TI55gSzpI_E [1:20:15]` What is the Day of Judgment? What is the Quranic Definition of As-Saa3
+  - تفسیر پیشینش از ۲۲:۱-۳ را اشتباه می‌داند و از الله طلب بخشش می‌کند
+- 2022-09-03 `MGvohTYC4-Q [0:07:19]` Why Muhammad was a Prophet for Bani Issrail, but NOT for Others? Breat
+  - ترجمهٔ «أبا» به «پدر» در ویدئوی YT127 غلط بود؛ معنای درست «نیاکان» (forefather) است و ترجمهٔ آن ویدئو اصلاح شد
+- 2023-04-29 `8cPonhjeKjc [0:39:23]` YT153 Sleepers of the Cave - The Companions of the Cave were NOT good 
+  - واژهٔ «مردان» را به‌کار برد، سپس گفت منظورش زنان و مردان است و عذرخواهی کرد
+- 2023-05-13 `M-3ivbHvJdw [1:02:17]` Who is Jibreel? Does he have 600 wings? Interpretation of Surah 94. Di
+  - ترجمهٔ «کلمه» در یوسف ۱۲:۵۴ از «با او صحبت کرد» به «او را توانمند کرد و در شورای درونی راه داد» اصلاح شد (تغییر نسبت به سری رمضان پیشین)
+- 2023-07-09 `QYTMIlvwSMg [0:20:45]` YT157 How to Have 'Barakah' and Why Moses Sought such 'Barakah'? Lesso
+  - عنوان بخش را از «ریسک» به «برکت» تغییر داد
+- 2023-07-09 `QYTMIlvwSMg [1:47:24]` YT157 How to Have 'Barakah' and Why Moses Sought such 'Barakah'? Lesso
+  - اسلاید قدیمی را اصلاح کرد: جملهٔ «نودی» در ۲۷:۸ به‌صورت خطاب موسی بود، اما این خطاب زمانی است که موسی به سراغ محمد آمد
+- 2023-07-09 `QYTMIlvwSMg [1:47:57]` YT157 How to Have 'Barakah' and Why Moses Sought such 'Barakah'? Lesso
+  - ترجمهٔ «blessing» برای «برکت» را ناکافی دانست و قول داد ترجمهٔ پیشرفته‌تری بدهد
+- 2023-07-23 `6QHG8aQ66lY [1:03:47]` YT158 Did Moses Split the Sea? How Many Times? Why we Should Distingui
+  - ترجمهٔ پیشین «کَذَبوا» (تکذیب ساده) را اصلاح کرد؛ «كذّبوا» تکذیب توجیه‌شده است و «آیات» در ۷:۱۴۶ نشانه‌های ذهنی‌اند
+- 2023-07-23 `6QHG8aQ66lY [1:30:10]` YT158 Did Moses Split the Sea? How Many Times? Why we Should Distingui
+  - «لا نُفَرِّقُ» را که قبلاً «هیچ فرقی نگذارید» ترجمه می‌شد اصلاح کرد؛ ترجمهٔ درست «معیار جدایی نمی‌سازیم» است و بسیاری از ترجمه‌ها را زمان امویان و همراهی با مسیحیان شام می‌داند
+- 2023-08-13 `3MrY8pkOTBg [1:02:32]` YT159 Does This Aya Challenges all "Quran-alone" (and Traditional) Taf
+  - ترجمهٔ آربری «ای مؤمنان» را اشتباه دانست؛ خطاب درست «ای کسانی که پیش از این ایمان آوردند» است (Sahih International در این بخش درست‌تر است)
+- 2023-08-13 `3MrY8pkOTBg [1:58:26]` YT159 Does This Aya Challenges all "Quran-alone" (and Traditional) Taf
+  - گفت بسیاری از ترجمه‌ها و توضیحاتی که قبلاً ارائه داده (از جمله دعاها) باید بازبینی و اصلاح شود
+- 2023-10-08 `1eJ_KBkpRLQ [1:57:26]` YT163 How the Quran Guides you to Make Good Decisions in Life, Busines
+  - گفت گاهی فهم قبلی‌اش با واقعیت تازه باطل می‌شود و باید اصلاح شود؛ خودش را هم مشمول این قاعده دانست.
+- 2023-12-10 `a8rJaJ1Q0kY [0:30:21]` YT167 The Metaphorical Masculine and Feminine in the Quran: Divinely G
+  - ترجمه‌های سنتی را در بعضی موارد «اشتباه» می‌داند اما نه در همه‌چیز؛ می‌گوید سقف دانش را بالا می‌برد
+- 2023-12-24 `N_Hiyz1hSmE [1:35:21]` YT168 What (or Who) are Tayran Abaabeel? Surah Al-Feel #105. Other Hug
+  - واژهٔ «drowsing» (خواب‌آلودگی) را به‌جای «dowsing» (غرق‌کردن با آب فراوان) گفته بود؛ اصلاح کرد و معنای سِجّيل را همان ریختن آب سنگین دانست
+- 2023-12-27 `B3rVsZbdp5w [0:04:09]` Revised Linguistic Derivation for 'Tayran Abaabeel'! A follow-up to YT
+  - جدول ریشه‌شناسی ویدیوی ۱۶۸ («ابل» از «إيل») نادرست بود؛ «إيل» به «أبابيل» نمی‌رسد
+- 2023-12-27 `B3rVsZbdp5w [0:05:48]` Revised Linguistic Derivation for 'Tayran Abaabeel'! A follow-up to YT
+  - شکل وزن با همزهٔ افزوده خلط شده بود؛ همزه در ریشه ذاتی است
+- 2023-12-27 `B3rVsZbdp5w [0:01:33]` Revised Linguistic Derivation for 'Tayran Abaabeel'! A follow-up to YT
+  - واژهٔ انگلیسی drows به dows اصلاح شد
+- 2023-12-27 `B3rVsZbdp5w [0:25:22]` Revised Linguistic Derivation for 'Tayran Abaabeel'! A follow-up to YT
+  - نتیجهٔ تفسیری (ابابیل = مربیان) پابرجاست؛ فقط اشتقاق عوض شد
+- 2024-01-14 `OfgwRlVCNr4 [1:25:28]` YT170 Intro to Story of Sulayman-Part 1-Do Not Use Allahumma in your D
+  - توصیهٔ قبلی‌اش دربارهٔ یکی از دعاهای سلیمان (ربی) را پس می‌گیرد: «اگر در چهار سال گذشته آن را گفته‌ام، عذر می‌خواهم؛ توصیه‌ام را نادیده بگیرید»
+- 2024-01-28 `ZF5yJKZM2o4 [0:41:30]` YT171 Story of Sulaymān-Part 2-Shocking Truth about the Woman who Expo
+  - در ۰:۴۰:۵۶ گفت تفسیر قبلی را تغییر نمی‌دهد و افزوده‌ها را در کروشه می‌گذارد؛ در ۰:۴۱:۳۰ «افراد بد» در ۲۷:۷ را به «افراد خوب در تلاش» اصلاح کرد.
+- 2024-02-04 `KgSGQ1s-xaU [1:25:08]` YT172 The Woman who Exposed her Legs - Examples of Her Treacherous Dou
+  - اصلاح آیه: در YT171 گفته بود ۲۷:۲۳ زبان سلیمان است؛ درست ۲۷:۲۲ است
+- 2024-02-04 `KgSGQ1s-xaU [0:44:54]` YT172 The Woman who Exposed her Legs - Examples of Her Treacherous Dou
+  - بازنگری در تدریس قبلی: زنِ نمل را در مثال رهبری ستایش می‌کرد؛ اکنون آن را خطا می‌داند
+- 2024-02-04 `KgSGQ1s-xaU [1:31:49]` YT172 The Woman who Exposed her Legs - Examples of Her Treacherous Dou
+  - بازنگری در روایت «قومی که کارشان را به زنی سپردند»: سال‌ها مبلّغ تفاسیری بود که آن را محدودیت کلی زنان می‌خواند؛ اکنون آن را ناظر به گروه خاصی می‌داند
+- 2024-02-25 `J1Wt_FBftw4 [2:00:16]` YT173 Fasting Ramadan. Taraweeh. A Major Discovery of Beautiful spirit
+  - تفسیر «یُطیقونَه» را در ۲۰۲۲ داده بود و اکنون آن را جایگزین یا مکمل می‌شمارد
+- 2024-03-02 `SirXi4Pjabs [1:37:31]` YT174 Nights of Siyam... Surprising Permissions and Exceptions
+  - معنای «صوم» در ۱۹:۲۶ را که پیش‌تر «سکوت» گفته بود اصلاح کرد و آن را خودداری فیزیکی دانست
+- 2024-03-10 `ssu2Rqc6TIQ [1:48:21]` YT175 How Sulayman Tricked Bilqees (The 'Queen') into Exposing her Leg
+  - تفسیر قبلی ملکهٔ سبا (YT49: ساق‌ها و زن فرمانروا) را «تفسیر ظاهری و غلط» خواند؛ اکنون زن را «قرین» و ساق‌ها را دو راز می‌داند
+- 2024-03-10 `ssu2Rqc6TIQ [2:12:37]` YT175 How Sulayman Tricked Bilqees (The 'Queen') into Exposing her Leg
+  - دعای سلیمان را در ویدئوهای قبلی خطا دانسته بود؛ اکنون می‌گوید دعا بعدها اصلاح شد و با وعدهٔ ذریه پاسخ گرفت
+- 2024-04-14 `DOdqPNFSvR8 [0:44:22]` YT176 Stunning Disclosure of Quranic Secrets! What is Mawj (Dangerous 
+  - فهم ۲۲:۵۲ (بحث «آیا الله بر عرش می‌نشیند») بازنویسی شد؛ استاد می‌گوید بهبود است، نه تغییر مفهوم.
+- 2024-04-14 `DOdqPNFSvR8 [1:06:33]` YT176 Stunning Disclosure of Quranic Secrets! What is Mawj (Dangerous 
+  - فهم ۱۴:۴ که در YT20/21 و YT93 آمده بود، با فهم تازه «از یا از طریق رسول» غنی‌تر شد، نه تغییر.
+- 2024-04-14 `DOdqPNFSvR8 [1:30:11]` YT176 Stunning Disclosure of Quranic Secrets! What is Mawj (Dangerous 
+  - ترجمهٔ «نساء/زنان» برای «ن» در ۳۳:۳۳ رد شد؛ «ن» یعنی پیروان متأخر پیامبر.
+- 2024-04-20 `DetieJkB_6Q [1:41:26]` Mawj Concealed Where You Didn't Expect! Necessity of Mawj (Dangerous W
+  - ادعای «کامل بودن» قرآن را دقیق‌تر کرد: کامل بودن از آنِ نظام الله است، نه تک‌تک اجزای قرآن
+- 2024-05-12 `yyiQJVkrJKY [0:44:05]` Why Was the Amazing Octopus Never Mentioned in the Quran? Who Composed
+  - ترجمهٔ «prevalent» را به «source of linguistic discernment» تصحیح کرد
+- 2024-05-26 `8EyjODDbpFE [1:55:34]` YT180 Can Malaa'ikah (Angels) be Guilty of Disobedience, Conceit? Who 
+  - واژهٔ «فرشته» را برای «ملائکه» نمی‌پسندد ولی فعلاً نگه می‌دارد و ممکن است در آینده واژهٔ دیگری انتخاب شود
+- 2024-06-09 `svkxaDGySqU [0:41:04]` YT181 Shocking! 3 Suspicious Quranic Supplications and Proofs on Why Y
+  - «یغفر لکم» را در ابتدا بخشش گفت، سپس به اتصال مجدد اصلاح کرد
+- 2024-06-09 `svkxaDGySqU [0:29:34]` YT181 Shocking! 3 Suspicious Quranic Supplications and Proofs on Why Y
+  - پیشنهاد داد آیهٔ ۴ را هم می‌توان در بخش سبز (گفتار دیگر) گذاشت، چون «قال» بعدی نشان می‌دهد گوینده عوض شده
+- 2024-06-09 `svkxaDGySqU [1:09:31]` YT181 Shocking! 3 Suspicious Quranic Supplications and Proofs on Why Y
+  - بخش ۲۴ را در تقسیم‌بندی رنگی اسلایدها به زرد (گفتار نوح) تغییر داد
+- 2024-06-09 `svkxaDGySqU [1:27:54]` YT181 Shocking! 3 Suspicious Quranic Supplications and Proofs on Why Y
+  - در پایان گفت برخی گفته‌هایش ممکن است اشتباه باشد و در حال اصلاح‌اند؛ خود را ابزار خواند
+- 2024-07-28 `827OX1GdC4Q [0:14:28]` YT183 Was 3issa ibn Maryam (Jesus) Truthful? ‘Mawj’ (duplicitous Speec
+  - ترجمهٔ «نهر = رود» (YT92) را «درست ولی کامل نیست» خواند و در این ویدئو به «دستور هشدار» اصلاح کرد
+- 2024-07-28 `827OX1GdC4Q [1:17:29]` YT183 Was 3issa ibn Maryam (Jesus) Truthful? ‘Mawj’ (duplicitous Speec
+  - در ۱۸:۳۳ قبلاً «جریان دانش» گفته بود؛ اکنون «نهر» را دستور هشدار می‌خواند
+- 2024-07-28 `827OX1GdC4Q [1:29:32]` YT183 Was 3issa ibn Maryam (Jesus) Truthful? ‘Mawj’ (duplicitous Speec
+  - خواست ترجمه‌ها را به‌روز کنند: «ترجمهٔ به‌روزشده» برای ۵:۱۱۶ و ماع
+- 2024-08-11 `vFiURGkmjtw [2:21:02]` Are We Witnessing the Last 2 Wars by Bani Issrail? Does Quran Surah 54
+  - گفت فهم قبلی‌اش از سورهٔ قمر (سری ماه) محدود بود و اکنون فهم گسترده‌تری دارد
+- 2024-09-08 `C8UBvaJaYdA [1:39:52]` YT185 Truth vs. Truthfulness, and Concealment in Quran and how It Appl
+  - ترجمهٔ «رافعک» به «elevating» را نپسندید و آن را میان گیومه گذاشت؛ توضیح کامل را به فرصت دیگر موکول کرد
+- 2024-09-08 `C8UBvaJaYdA [2:21:26]` YT185 Truth vs. Truthfulness, and Concealment in Quran and how It Appl
+  - احتمال داد در شماره‌گذاری برخی آیه‌ها اشتباه کرده باشد
+- 2024-10-13 `Ve8T0Aw2OJM [0:19:35]` YT186 Quranic Philosophy of Life in the Universe and Afterlife: What r
+  - ترجمهٔ «ملک» را از dominion (سلطه) به governance (حکمرانی) تغییر داد؛ دلیل: انسان اختیار دارد و الله بر او سلطه ندارد
+- 2024-10-27 `izIFmvAznUA [1:36:28]` YT187 Extra-Sensory Human Communication Even Beyond Death
+  - خواب تکراری‌اش را سال‌ها بی‌معنا می‌دانست؛ با فهم «اصطلاحات» آن، پیام را «بیدار شو و خانه را بازسازی کن» خواند.
+- 2024-11-24 `B-10Pv5jDGE [1:34:25]` YT188 Paradise Lost: A Misunderstood Quranic Tale with a Profound Real
+  - در سری یوسف دو بار عمداً نظر خود را اصلاح کرد؛ خودتصحیحی را بالاترین شایستگی می‌داند
+- 2025-01-12 `cR7aB4_BHZM [0:39:54]` YT190 Fallacy of the Pious Predecessors. Lies Upon Lies to Keep you fr
+  - استاد می‌گوید ۲۰ تا ۲۵ سال کتاب‌های سنت را تدریس و باور می‌کرد، تا اینکه پرسید آیا قرآن با آن موافق است؛ پس نظر قبلی‌اش را کنار گذاشت
+- 2025-02-09 `t3kNyuB5vno [1:19:51]` YT193 Responding to Critics: (Surprise) How to Defeat a Quranist in an
+  - گفت پس از ۱۸۰ ویدئو برخی ادعاها را بدون شواهد کامل بیان کرده و این را در حال اصلاح می‌داند
+- 2025-02-09 `t3kNyuB5vno [1:45:32]` YT193 Responding to Critics: (Surprise) How to Defeat a Quranist in an
+  - گفت اگر تفسیر قبلی خودش را اصلاح کند، برای شنوندگان دشوار است و این بخشی از آزمون است، نه نشانهٔ وابستگی به شخص او
+- 2025-02-16 `HefO8aC2jJY [0:02:16]` YT194 Responding to Critics: What is the Purpose of the Quran? Why it'
+  - نام لغت‌شناس فرهنگ لغت را که پیش‌تر به ابوعلی نسبت داده بود، به فیروزآبادی اصلاح کرد.
+- 2025-02-16 `HefO8aC2jJY [1:43:57]` YT194 Responding to Critics: What is the Purpose of the Quran? Why it'
+  - در ویدئوهای اولیه از «ساعیم» (sayam) برای پیامبر استفاده می‌کرده که اشتباه بوده؛ اصلاح کرده است.
+- 2025-02-16 `HefO8aC2jJY [0:32:08]` YT194 Responding to Critics: What is the Purpose of the Quran? Why it'
+  - شمار پرسش‌های سوره یوسف را از ۱۵۳ به ۱۵۲ اصلاح کرد.
+- 2025-03-16 `BCmPnUDcY3s [0:39:17]` YT197 Why God Chose Abraham Even After he Failed? The Trouble with Org
+  - شمارهٔ آیهٔ «ملّت» را از ۲۶۸۴ به ۲۸۲ اصلاح کرد (لغزش گفتاری)
+- 2025-03-23 `eyNG74RYrvg [1:07:00]` YT198 Abraham Master Linguist, Philosopher of Monotheism. The Trouble 
+  - درباره «ماهی/مهدی» (MAI) گفته بود «نداریم»؛ اکنون توضیح می‌دهد که منظورش نپذیرفتن معنای آنان بوده، نه نفی کلی
+- 2025-03-23 `eyNG74RYrvg [0:41:49]` YT198 Abraham Master Linguist, Philosopher of Monotheism. The Trouble 
+  - در توضیح «سبیل» (۳:۹۷) گفت «عالم» را اشتباه به‌کار برده و اصلاح کرد
+- 2025-05-25 `_fhza13D3jE [0:05:59]` How to Understand the Characters in Quranic Stories? A Fun New Way to 
+  - سومین نوع رسول را در ابتدای توضیح نگفته بود و بعداً افزود
+- 2025-06-08 `gdfyaidec7U [1:00:23]` Why I wish that Abraham learned to ride a bicycle? A New Definition of
+  - پیش‌تر گفته بود ابراهیم صحف را در زمان حیاتش داشت؛ بعداً اصلاح کرد که صحف متعلق به موسی است و ابراهیم در تدوینش سهم داشت
+- 2025-08-06 `iyypfCCd3lg [1:29:56]` Does the Quran Talk about Quantum Physics & Nature of Reality? What Ca
+  - عادت گفتن «السلام علیکم» را پس از کشف ۶:۵۴ کنار گذاشت؛ در ویدیوهای اولیه همین را می‌گفت.
+- 2025-08-13 `ZqdWj4YdL_Y [0:46:14]` YT207 Where Are Muhammad Friday Sermons? + Other Troubling Questions f
+  - استاد می‌گوید سی سال سنتی بود و از تناقض‌ها به پاسخ‌جویی تنها از الله رسید؛ این تغییر شخصی و کلی است، نه اصلاح یک ادعای مشخص
+- 2025-11-01 `-IUXqj-OruE [0:14:15]` YT209 Signs that are Available Only for Those who Question the Traditi
+  - ترجمهٔ «راود» به اغوای جنسی را که خودش پیش‌تر پذیرفته بود کنار گذاشت و ترجمهٔ جدیدی ساخت
+- 2025-12-28 `QeIyVbf6d80 [1:27:04]` YT211 Quranic Secrets Hidden in Plain Sight. Linguistic Mimicry in the
+  - گفت گاهی اشتباه می‌کند و در روش و ترجمه اصلاح می‌کند (بدون مورد مشخص)
+- 2026-02-01 `1Kh8mwHEOik [1:53:21]` YT212 دستورهای روش درون قرآن
+  - استاد می‌گوید ۲۵ سال روش سنتی تدریس کرد، سپس با جست‌وجوی قرآن به ناسازگاری آن پی برد
+- 2026-02-25 `q1PHalNQ_HE [0:01:04]` Walking Together Toward the Truth
+  - گفت وقتی تفسیر پیشین خود را که اشتباه بود بازنگری و بازتعریف می‌کند، این کار آزمون است و دکتر هانی منبع دانش نیست.
+- 2026-03-22 `QolAmtu6aAs [1:18:02]` YT213 Why Supplications (Du'aa) Not Accepted? Answer from Qur'an
+  - «تقوا» را پیش‌تر «پرهیزگاری» ترجمه می‌کرد؛ اکنون «انضباط» (دیسیپلین) می‌گوید
+- 2026-03-22 `QolAmtu6aAs [0:12:00]` YT213 Why Supplications (Du'aa) Not Accepted? Answer from Qur'an
+  - «انسان» در ۱۷:۱۱ را پیش‌تر بشر ترجمه می‌کرد؛ اکنون «مرد قابل هدایت مستقیم» می‌گوید
+- 2026-04-16 `zpqhbmNqzU8 [0:00:31]` The Methodology of Self-Correction
+  - گفت در ادعایی پیشین اشتباه کرده و اکنون آن را اصلاح می‌کند؛ این را «صراط مستقیم» می‌داند.
+- 2026-05-24 `PfbqGejlps0 [0:49:50]` YT214 Why Bismi is spelled in 2 Different Ways in the Qur’an? An Unpre
+  - در گذشته «بسم» را «انتخاب‌شده» خوانده بود؛ اکنون می‌گوید «مجاز‌شده» (permitted) است
+- 2026-05-24 `PfbqGejlps0 [0:59:50]` YT214 Why Bismi is spelled in 2 Different Ways in the Qur’an? An Unpre
+  - عبارت «در حالی که از نعمتت محروم‌اند» را تازه به ترجمهٔ «غیر» افزود
+- 2026-05-24 `PfbqGejlps0 [1:02:28]` YT214 Why Bismi is spelled in 2 Different Ways in the Qur’an? An Unpre
+  - «الضالین» را ۳ سال پیش اشتباه معنا کرده بود؛ اکنون اسم فاعل متعدی و یعنی گمراه‌کنندگان می‌داند
+- 2026-06-01 `ziowbsaoljY [0:02:05]` Dr. Hany’s Testimony & The Organic Qur’anic Methodology
+  - پس از ۲۵ سال تدریس روش سنتی پرسید آیا قرآن این را می‌پسندد؛ جواب منفی بود و مسیر تازه گرفت
+- 2026-06-06 `hP6Cfz8FP7A [0:30:36]` YT215 Twelve SECRET Keys to Unlock The Quran! An Unprecedented Disclos
+  - پیامبر یک بار عذاب قبر را نفی و بعد اثبات کرد؛ یعنی حتی در تفسیر ممکن است نظرش عوض شود
+- 2026-07-06 `aYg6Ncs1zRg [0:00:32]` Āya 2:37 as a Universal Message for Every Believer
+  - تأکید بر اینکه پیامبر خطا داشت و باید از فهم غلط دست بکشیم؛ استاد خود را هم مشمول می‌داند
+- 2026-07-12 `gM9Io74VQ_4 [0:06:49]` YT216 Who Composed The Qur’an? And Why Knowing this is Truly Liberatin
+  - پیش‌تر عبارت «کلام مخلوق‌نشده» را برای قرآن به‌کار برده بود؛ اکنون آن را نادرست می‌داند و می‌گوید «مخلوق یا غیرمخلوق» دربارهٔ متن قرآن معنای درستی ندارد
+- 2026-07-14 `ek5mX8ra8j0 [0:01:36]` Why ad-Deen Means More
+  - پیش‌تر «الدین» را فقط «نظم برقرارشده» تعریف کرده بود؛ اکنون معنای دوم (اعضای مجموعه) را می‌افزاید
+- 2026-07-19 `spK6yZfEVJ4 [0:16:37]` YT217 True Khilaafa that Muhammad Foretold? «He went silent after that
+  - آیهٔ ۲۱:۲۴ را که در YT216 گفته بود ولی جا انداخته بود، در این ویدئو به‌عنوان اصلاح اضافه کرد
+- 2026-07-19 `spK6yZfEVJ4 [1:36:43]` YT217 True Khilaafa that Muhammad Foretold? «He went silent after that
+  - شمارهٔ آیهٔ اسلاید را در حین ارائه اصلاح کرد (به ۷:۱۴۳)
+- 2026-08-02 `bAhRv-RiVrA [1:52:33]` Scholars Who Teach Obsolete, Outdated Knowledge, But They Don't Know i
+  - دربارهٔ رسول آینده: هفت سال ابتدا رد می‌کرد؛ اکنون متقاعد است که رسولی دیگر می‌آید.
+- 2026-08-02 `bAhRv-RiVrA [1:20:41]` Scholars Who Teach Obsolete, Outdated Knowledge, But They Don't Know i
+  - اعتراف به اشتباهات دعوتی گذشته و تلاش برای اصلاح آن‌ها در کانال.
+- 2026-10-18 `7NPHpsQ8jWc [1:44:55]` YT220 A Foolproof Method to Extract Amazing Knowledge from Quran! Dr H
+  - ضمیر فراموشی ۱۲:۴۲ از زندانی به یوسف برگردانده شد و سی‌قسمتی قبلی یوسف اصلاح شد
+- 2026-10-18 `7NPHpsQ8jWc [0:03:18]` YT220 A Foolproof Method to Extract Amazing Knowledge from Quran! Dr H
+  - روش فراپیوندها برخی نتایج قبلی را تغییر می‌دهد؛ این خودتصحیحی روش است
+- 2026-10-18 `7NPHpsQ8jWc [1:41:47]` YT220 A Foolproof Method to Extract Amazing Knowledge from Quran! Dr H
+  - گوینده ۱۸:۶۳ از فتی به موسی تغییر کرد؛ تفسیر سنتی داستان خضر نادرست خوانده شد

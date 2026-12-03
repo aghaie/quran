@@ -1,0 +1,28 @@
+# موضوع‌ها
+
+- [روش‌شناسی خوانش قرآن](methodology.md) — 168
+- [نقد تفسیر و ترجمهٔ سنتی](tafsir-critique.md) — 119
+- [زبان، لسان و ریشه‌شناسی](language.md) — 102
+- [ماهیت قرآن](quran-nature.md) — 39
+- [رسول، نبی و اُمّی](prophets.md) — 37
+- [تورات، انجیل و کتب پیشین](scriptures.md) — 36
+- [داستان یوسف](story-yusuf.md) — 34
+- [خودسازی و تقوا](self-development.md) — 33
+- [دربارهٔ کانال و اطلاعیه‌ها](channel-meta.md) — 32
+- [روزه و رمضان](fasting.md) — 27
+- [new:story-zulqarnayn](new-story-zulqarnayn.md) — 27
+- [حدیث و روایات](hadith.md) — 25
+- [ذکر](dhikr.md) — 22
+- [آخرت، بهشت و جهنم](afterlife.md) — 21
+- [باورهای آسیب‌زننده](harmful-beliefs.md) — 20
+- [دعا](dua.md) — 17
+- [داستان موسی](story-musa.md) — 14
+- [سلیمان و ملکهٔ سبا](story-saba.md) — 11
+- [پسران آدم](story-adam-sons.md) — 11
+- [مریم و عیسی](story-maryam-isa.md) — 8
+- [داستان «خضر»](story-khidr.md) — 7
+- [ابلیس و شیطان](satan.md) — 6
+- [داستان‌های دیگر](stories-other.md) — 3
+- [شب قدر](laylat-qadr.md) — 3
+- [صدقه و انفاق](sadaqa.md) — 3
+- [new:causality](new-causality.md) — 1
