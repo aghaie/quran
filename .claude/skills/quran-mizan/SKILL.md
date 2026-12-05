@@ -7,6 +7,8 @@ description: Use when the user wants a Quran verse, word, passage or claim read 
 
 پاسخ فارسی، ساده، با مثالِ آیه. داور خودِ قرآن است؛ نظرِ استاد و سنت شاهدند. این skill روش را **اجرا** می‌کند؛ برای «استاد چه می‌گوید» `quran-method` را به کار ببر.
 
+**اصلِ موضوع:** قرآن حق است؛ شک همیشه به خوانشِ ماست، نه به متن. این اصل گواهِ هیچ خوانشی نیست و برچسبی را بالا نمی‌برد (متنِ کامل: آغازِ `method/mizan.md`).
+
 ## سه قانونِ شکستن‌ناپذیر
 1. **هیچ شماری از حافظه.** هر «N بار»، «فقط»، «همه‌جا» را با ابزار بگیر و همان واحدی را که شمردی بنویس (ریشه / لِم / صورتِ دقیق / عبارت).
 2. **هر ادعا یک برچسب:** علم / ظن قوی / ظن / ظن ضعیف / ناشناخته / رد. تعریف و سه قرارداد: `method/mizan/AGENT-BRIEF.md`، بندِ «2. **برچسب:**» زیرِ «قانون‌ها». شک = برچسبِ پایین‌تر. علم و ظن قوی هر دو «استوار»‌اند؛ مرزشان تا یک پله تکرارشدنی نیست.
@@ -24,6 +26,7 @@ description: Use when the user wants a Quran verse, word, passage or claim read 
 | نامزدهای مکانیکیِ یک سوره | `python3 scripts/candidates.py <سوره>` |
 | تازگی نسبت به تفسیرها | `python3 scripts/novelty.py` |
 | خوانش‌های استاد برای یک ریشه | `python3 scripts/dossier.py <ریشه>` |
+| لغتِ کهن، معناهای یک حرف، ریشهٔ سامی (شاهد؛ پس از داوری با آیه، بی‌اثر بر برچسب) | skill `arabic-lugha` · `python3 scripts/lugha.py <ریشه>` · `lugha.py harf <حرف>` |
 
 پیش از کار، خودآزماییِ ابزارها (هر چهار باید `ok` بدهند): `for t in qtool swords chance window; do python3 scripts/$t.py test | tail -1; done`
 
@@ -40,7 +43,7 @@ description: Use when the user wants a Quran verse, word, passage or claim read 
 5. پاسخ: معنا + برچسب + آیه‌های گواه + آنچه قرآن نمی‌گوید.
 
 ## حالتِ ۲: ادامهٔ قرائتِ ۱→۱۱۴
-مکان‌نما: `method/readings/PROGRESS.md`. روال: `method/readings/BRIEF.md` بخشِ «روالِ ۱→۱۱۴». پیش از هر سوره همهٔ `method/readings/TECHNIQUES.md` را روی آن اجرا کن. دستورِ sub-agentها: `method/mizan/AGENT-BRIEF.md` (پروندهٔ واژه)، `LINK-BRIEF.md` (پیوند)، `TRANSLATE-BRIEF.md` (ترجمه). داوریِ نهایی و شمارِ یافته‌ها با Claudeِ اصلی است.
+مکان‌نما: `method/readings/PROGRESS.md`. روال: `method/readings/BRIEF.md` بخشِ «روالِ ۱→۱۱۴». روش: سه اصل و وارسیِ `method/readings/TECHNIQUES.md`؛ بایگانی (`TECHNIQUES-archive.md`، همان شماره‌های «TECHNIQUES N») فقط برای مراجعه. گزارشِ سوره با یک صفحهٔ پیامِ ساده آغاز می‌شود؛ پیوند و شمارش پیوست است (چیدمان: پایانِ `BRIEF.md`). دستورِ sub-agentها: `method/mizan/AGENT-BRIEF.md` (پروندهٔ واژه)، `LINK-BRIEF.md` (پیوند)، `TRANSLATE-BRIEF.md` (ترجمه). داوریِ نهایی و شمارِ یافته‌ها با Claudeِ اصلی است.
 - **پس از جذبِ حکم‌ها و پیش از ترجمه:** وارسیِ میان‌سطری؛ حکم‌های تازه را کنارِ هم بخوان، نه تک‌تک (TECHNIQUES ۶۰). ترجمه سخت‌ترین آزمونِ حکم است (۵۹).
 - **هر agent پوشهٔ موقتِ جدا.** اگر ابزاری در میانهٔ کار عوض شد، هر عددی که agentها پیش از آن گزارش کرده‌اند دوباره بگیر.
 - **هر پنج سوره یک‌بار آزمونِ نشستن:** `scripts/fitpack.py` و `method/mizan/fit/BRIEF.md`؛ حکم‌های پرتکرار را در ۱۲ آیه از سوره‌های نخوانده می‌آزماید و کاربردهای پوشش‌نشده را پیش از رسیدنِ سوره‌شان نشان می‌دهد (`method/mizan/fit/README.md`).
@@ -63,4 +66,4 @@ description: Use when the user wants a Quran verse, word, passage or claim read 
 - آزمونِ آماری فقط بسامد را می‌سنجد؛ معنا را داوری نمی‌کند.
 
 ## پس از هر پیشرفت
-`OPEN.md` (پرسشِ باز)، `CHANGES.md` (حکمِ عوض‌شده)، `TECHNIQUES.md` (شگردِ تازه)، `README.md` و سندِ آنلاین با هم (نشانی در `BRIEF.md`)، `vcheck.py` روی README، commit بی push.
+`OPEN.md` (پرسشِ باز)، `CHANGES.md` (حکمِ عوض‌شده)، `TECHNIQUES-archive.md` (شگردِ تازه، فقط اگر لازم بود)، `README.md` و سندِ آنلاین با هم (نشانی در `BRIEF.md`)، `vcheck.py` روی README، commit بی push.

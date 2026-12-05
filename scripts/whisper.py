@@ -2,6 +2,7 @@
 اجرا: nice -n 15 .venv/bin/python whisper.py ID [ID…]      (--test: فقط ۵ دقیقهٔ اول، چاپ سرعت)
 از سر گرفتنی: ویدئویی که متنش هست رد می‌شود.
 """
+import os
 import json, os, subprocess, sys, tempfile, time
 from pathlib import Path
 import yt_dlp, youtube

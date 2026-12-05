@@ -11,3 +11,10 @@ method/ext/hadith/
 method/ext/tafsir/*.jsonl
 method/ext/tafsir/*.jsonl
 method/readings/candidates/
+method/ext/lugha/
+method/ustad/win-*.txt
+method/ext/tafsir/*.txt
+method/ext/semitic/
+method/ext/qiraat/*.jsonl
+method/ext/coranicum/
+method/ext/kitabe/

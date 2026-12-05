@@ -6,8 +6,8 @@
 
 ## وضعِ کار
 
-- خوانده‌شده: سوره‌های ۱ تا ۸، ۲۴، ۷۰، و ۹۸ تا ۱۱۴. سورهٔ ۹ نیمه‌کاره است.
-- مانده: **۸۷ سوره**، از ۹ تا ۹۷ (جز ۲۴ و ۷۰). جدول: [method/readings/PROGRESS.md](method/readings/PROGRESS.md)
+- خوانده‌شده: سوره‌های ۱ تا ۱۳، ۲۴، ۷۰، و ۹۸ تا ۱۱۴.
+- مانده: **۸۲ سوره**، از ۱۴ تا ۹۷ (جز ۲۴ و ۷۰). جدول: [method/readings/PROGRESS.md](method/readings/PROGRESS.md)
 - یافته‌ها به زبانِ ساده: [method/readings/README.md](method/readings/README.md)
 - واژه‌نامهٔ سنجیده (خروجیِ اصلی): [method/quran-lexicon.md](method/quran-lexicon.md)
 
@@ -47,4 +47,4 @@
 
 This repo reads the Quran using only the Quran. For each word, the meaning is taken from its other occurrences in the Quran. Every count is produced by a script, never from memory. Every claim gets a label (certain / strong / probable / weak / unknown / refuted), and every finding goes through a refutation test before it is recorded. Classical tafsir and the lectures of Dr. Hany Atchan (Marvelous Quran) are kept as **witnesses, not judges**.
 
-Surahs 1–8, 24, 70 and 98–114 are done. **87 surahs remain.** If you have an AI coding agent (Claude Code, Codex, Gemini CLI…), you can claim a surah and send a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md), which includes a ready-to-paste prompt. Arabic is required to review the output; the write-up is in Persian.
+Surahs 1–13, 24, 70 and 98–114 are done. **82 surahs remain.** If you have an AI coding agent (Claude Code, Codex, Gemini CLI…), you can claim a surah and send a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md), which includes a ready-to-paste prompt. Arabic is required to review the output; the write-up is in Persian.

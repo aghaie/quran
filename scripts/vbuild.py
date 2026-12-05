@@ -10,6 +10,8 @@ for f in sorted(glob.glob(str(M / 'ventries/*.jsonl'))) + sorted(glob.glob(str(M
     for l in open(f):
         if l.strip():
             x = json.loads(l); V[x['id']] = x
+for i, r in json.load(open(M.parent / 'youtube/source.json')).items():  # کوتاه‌ویدئو = برشِ سخنرانیِ پیشین؛ تاریخِ سخن، نه تاریخِ انتشار (scripts/shortsrc.py)
+    if i in V: V[i]['date'] = r['date']
 idx = {}
 for l in open(M.parent / 'youtube/videos.jsonl'):
     r = json.loads(l); idx[r['id']] = r

@@ -403,3 +403,4 @@
 | 399 | 2026-11-27 | shorts | 2′ | [A Dictionary Says It — Does That Make It True?](https://youtu.be/Bk5-9bsJhBE) | [متن](transcripts/Bk5-9bsJhBE.txt) |
 | 400 | 2026-11-30 | shorts | 2′ | [What Every Muslim Should Know About Islamic History](https://youtu.be/rVUvhF9L5q0) | [متن](transcripts/rVUvhF9L5q0.txt) |
 | 401 | 2026-12-02 | shorts | 1′ | [Is Traditional Knowledge Enough to Guide Muslims Today?](https://youtu.be/VTGdy-4m_YA) | [متن](transcripts/VTGdy-4m_YA.txt) |
+| 402 | 2026-12-04 | shorts | 1′ | [The Quran Expects You to Think Like an Investigator!](https://youtu.be/2gLO-yrPvaA) | [متن](transcripts/2gLO-yrPvaA.txt) |

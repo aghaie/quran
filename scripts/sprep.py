@@ -22,5 +22,5 @@ for i in range(3):
         for x in vs[:6]: out.append(f"  - {x[0]}:{x[1]} {Q[x]}")
         if len(vs)>6: out.append(f"  - … و {len(vs)-6} آیهٔ دیگر در سوره {N} (`python3 scripts/swords.py lem {l}`)")
         out.append('')
-    open(f'method/mizan/dossiers-00{N}/rev{N}-in-{i}.md','w').write('\n'.join(out))
+    open(f'method/mizan/dossiers-{N:03d}/rev{N}-in-{i}.md','w').write('\n'.join(out))
 print(len(rare),len(have))

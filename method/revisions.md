@@ -190,12 +190,16 @@
   - احتمال داد در شماره‌گذاری برخی آیه‌ها اشتباه کرده باشد
 - 2024-10-13 `Ve8T0Aw2OJM [0:19:35]` YT186 Quranic Philosophy of Life in the Universe and Afterlife: What r
   - ترجمهٔ «ملک» را از dominion (سلطه) به governance (حکمرانی) تغییر داد؛ دلیل: انسان اختیار دارد و الله بر او سلطه ندارد
+- 2024-10-13 `ek5mX8ra8j0 [0:01:36]` Why ad-Deen Means More
+  - پیش‌تر «الدین» را فقط «نظم برقرارشده» تعریف کرده بود؛ اکنون معنای دوم (اعضای مجموعه) را می‌افزاید
 - 2024-10-27 `izIFmvAznUA [1:36:28]` YT187 Extra-Sensory Human Communication Even Beyond Death
   - خواب تکراری‌اش را سال‌ها بی‌معنا می‌دانست؛ با فهم «اصطلاحات» آن، پیام را «بیدار شو و خانه را بازسازی کن» خواند.
 - 2024-11-24 `B-10Pv5jDGE [1:34:25]` YT188 Paradise Lost: A Misunderstood Quranic Tale with a Profound Real
   - در سری یوسف دو بار عمداً نظر خود را اصلاح کرد؛ خودتصحیحی را بالاترین شایستگی می‌داند
 - 2025-01-12 `cR7aB4_BHZM [0:39:54]` YT190 Fallacy of the Pious Predecessors. Lies Upon Lies to Keep you fr
   - استاد می‌گوید ۲۰ تا ۲۵ سال کتاب‌های سنت را تدریس و باور می‌کرد، تا اینکه پرسید آیا قرآن با آن موافق است؛ پس نظر قبلی‌اش را کنار گذاشت
+- 2025-02-09 `q1PHalNQ_HE [0:01:04]` Walking Together Toward the Truth
+  - گفت وقتی تفسیر پیشین خود را که اشتباه بود بازنگری و بازتعریف می‌کند، این کار آزمون است و دکتر هانی منبع دانش نیست.
 - 2025-02-09 `t3kNyuB5vno [1:19:51]` YT193 Responding to Critics: (Surprise) How to Defeat a Quranist in an
   - گفت پس از ۱۸۰ ویدئو برخی ادعاها را بدون شواهد کامل بیان کرده و این را در حال اصلاح می‌داند
 - 2025-02-09 `t3kNyuB5vno [1:45:32]` YT193 Responding to Critics: (Surprise) How to Defeat a Quranist in an
@@ -206,6 +210,8 @@
   - در ویدئوهای اولیه از «ساعیم» (sayam) برای پیامبر استفاده می‌کرده که اشتباه بوده؛ اصلاح کرده است.
 - 2025-02-16 `HefO8aC2jJY [0:32:08]` YT194 Responding to Critics: What is the Purpose of the Quran? Why it'
   - شمار پرسش‌های سوره یوسف را از ۱۵۳ به ۱۵۲ اصلاح کرد.
+- 2025-02-16 `zpqhbmNqzU8 [0:00:31]` The Methodology of Self-Correction
+  - گفت در ادعایی پیشین اشتباه کرده و اکنون آن را اصلاح می‌کند؛ این را «صراط مستقیم» می‌داند.
 - 2025-03-16 `BCmPnUDcY3s [0:39:17]` YT197 Why God Chose Abraham Even After he Failed? The Trouble with Org
   - شمارهٔ آیهٔ «ملّت» را از ۲۶۸۴ به ۲۸۲ اصلاح کرد (لغزش گفتاری)
 - 2025-03-23 `eyNG74RYrvg [1:07:00]` YT198 Abraham Master Linguist, Philosopher of Monotheism. The Trouble 
@@ -222,34 +228,28 @@
   - استاد می‌گوید سی سال سنتی بود و از تناقض‌ها به پاسخ‌جویی تنها از الله رسید؛ این تغییر شخصی و کلی است، نه اصلاح یک ادعای مشخص
 - 2025-11-01 `-IUXqj-OruE [0:14:15]` YT209 Signs that are Available Only for Those who Question the Traditi
   - ترجمهٔ «راود» به اغوای جنسی را که خودش پیش‌تر پذیرفته بود کنار گذاشت و ترجمهٔ جدیدی ساخت
+- 2025-11-30 `aYg6Ncs1zRg [0:00:32]` Āya 2:37 as a Universal Message for Every Believer
+  - تأکید بر اینکه پیامبر خطا داشت و باید از فهم غلط دست بکشیم؛ استاد خود را هم مشمول می‌داند
 - 2025-12-28 `QeIyVbf6d80 [1:27:04]` YT211 Quranic Secrets Hidden in Plain Sight. Linguistic Mimicry in the
   - گفت گاهی اشتباه می‌کند و در روش و ترجمه اصلاح می‌کند (بدون مورد مشخص)
 - 2026-02-01 `1Kh8mwHEOik [1:53:21]` YT212 دستورهای روش درون قرآن
   - استاد می‌گوید ۲۵ سال روش سنتی تدریس کرد، سپس با جست‌وجوی قرآن به ناسازگاری آن پی برد
-- 2026-02-25 `q1PHalNQ_HE [0:01:04]` Walking Together Toward the Truth
-  - گفت وقتی تفسیر پیشین خود را که اشتباه بود بازنگری و بازتعریف می‌کند، این کار آزمون است و دکتر هانی منبع دانش نیست.
+- 2026-02-01 `ziowbsaoljY [0:02:05]` Dr. Hany’s Testimony & The Organic Qur’anic Methodology
+  - پس از ۲۵ سال تدریس روش سنتی پرسید آیا قرآن این را می‌پسندد؛ جواب منفی بود و مسیر تازه گرفت
 - 2026-03-22 `QolAmtu6aAs [1:18:02]` YT213 Why Supplications (Du'aa) Not Accepted? Answer from Qur'an
   - «تقوا» را پیش‌تر «پرهیزگاری» ترجمه می‌کرد؛ اکنون «انضباط» (دیسیپلین) می‌گوید
 - 2026-03-22 `QolAmtu6aAs [0:12:00]` YT213 Why Supplications (Du'aa) Not Accepted? Answer from Qur'an
   - «انسان» در ۱۷:۱۱ را پیش‌تر بشر ترجمه می‌کرد؛ اکنون «مرد قابل هدایت مستقیم» می‌گوید
-- 2026-04-16 `zpqhbmNqzU8 [0:00:31]` The Methodology of Self-Correction
-  - گفت در ادعایی پیشین اشتباه کرده و اکنون آن را اصلاح می‌کند؛ این را «صراط مستقیم» می‌داند.
 - 2026-05-24 `PfbqGejlps0 [0:49:50]` YT214 Why Bismi is spelled in 2 Different Ways in the Qur’an? An Unpre
   - در گذشته «بسم» را «انتخاب‌شده» خوانده بود؛ اکنون می‌گوید «مجاز‌شده» (permitted) است
 - 2026-05-24 `PfbqGejlps0 [0:59:50]` YT214 Why Bismi is spelled in 2 Different Ways in the Qur’an? An Unpre
   - عبارت «در حالی که از نعمتت محروم‌اند» را تازه به ترجمهٔ «غیر» افزود
 - 2026-05-24 `PfbqGejlps0 [1:02:28]` YT214 Why Bismi is spelled in 2 Different Ways in the Qur’an? An Unpre
   - «الضالین» را ۳ سال پیش اشتباه معنا کرده بود؛ اکنون اسم فاعل متعدی و یعنی گمراه‌کنندگان می‌داند
-- 2026-06-01 `ziowbsaoljY [0:02:05]` Dr. Hany’s Testimony & The Organic Qur’anic Methodology
-  - پس از ۲۵ سال تدریس روش سنتی پرسید آیا قرآن این را می‌پسندد؛ جواب منفی بود و مسیر تازه گرفت
 - 2026-06-06 `hP6Cfz8FP7A [0:30:36]` YT215 Twelve SECRET Keys to Unlock The Quran! An Unprecedented Disclos
   - پیامبر یک بار عذاب قبر را نفی و بعد اثبات کرد؛ یعنی حتی در تفسیر ممکن است نظرش عوض شود
-- 2026-07-06 `aYg6Ncs1zRg [0:00:32]` Āya 2:37 as a Universal Message for Every Believer
-  - تأکید بر اینکه پیامبر خطا داشت و باید از فهم غلط دست بکشیم؛ استاد خود را هم مشمول می‌داند
 - 2026-07-12 `gM9Io74VQ_4 [0:06:49]` YT216 Who Composed The Qur’an? And Why Knowing this is Truly Liberatin
   - پیش‌تر عبارت «کلام مخلوق‌نشده» را برای قرآن به‌کار برده بود؛ اکنون آن را نادرست می‌داند و می‌گوید «مخلوق یا غیرمخلوق» دربارهٔ متن قرآن معنای درستی ندارد
-- 2026-07-14 `ek5mX8ra8j0 [0:01:36]` Why ad-Deen Means More
-  - پیش‌تر «الدین» را فقط «نظم برقرارشده» تعریف کرده بود؛ اکنون معنای دوم (اعضای مجموعه) را می‌افزاید
 - 2026-07-19 `spK6yZfEVJ4 [0:16:37]` YT217 True Khilaafa that Muhammad Foretold? «He went silent after that
   - آیهٔ ۲۱:۲۴ را که در YT216 گفته بود ولی جا انداخته بود، در این ویدئو به‌عنوان اصلاح اضافه کرد
 - 2026-07-19 `spK6yZfEVJ4 [1:36:43]` YT217 True Khilaafa that Muhammad Foretold? «He went silent after that

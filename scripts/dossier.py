@@ -6,7 +6,7 @@
 برای هر آیه: متن، lemma و صیغهٔ واژه‌های ریشه، خوانش‌های استاد (verses-videos.md)، و ویدئوهایی که آیه را روی اسلاید آورده‌اند با زمان و گفتارِ همان لحظه (youtube/merged).
 ریشه‌ها از Quranic Arabic Corpus v0.4 (نسخهٔ mustafa0x/quran-morphology، GPL)؛ ابزار جست‌وجوست، نه منبع معنا.
 پیش از هر ✗ علیه استاد، گفتارِ آمده در بخش «اسلاید و گفتار» را بخوان و پاسخ او را در پرونده بیاور (بند ۶ روال mizan)."""
-import collections, re, sys
+import collections, json, re, sys
 from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
@@ -47,9 +47,11 @@ SLIDE = re.compile(r'(?:⟦اسلاید⟧ |؛ )(\d+:\d+) ')
 def load_slides():
     """آیه ← [(ویدئو، تاریخ، زمان، گفتارِ همان بند)]"""
     S = collections.defaultdict(list)
+    SRC = json.load(open(R / 'youtube/source.json'))  # تاریخِ سخن، نه انتشارِ کوتاه‌ویدئو
     for p in sorted((R / 'youtube/merged').glob('*.txt')):
         lines = p.read_text(encoding='utf-8').splitlines()
         date = (lines[1].split('|')[1].strip() if len(lines) > 1 and '|' in lines[1] else '')
+        date = SRC.get(p.stem, {}).get('date', date)
         ts, speech, pending = '', '', []
         for l in lines:
             m = re.match(r'^\[(\d+:\d\d:\d\d)\] (.*)', l)
