@@ -18,7 +18,14 @@ def lines(text):
     T = {}
     for l in text.splitlines():
         m = re.match(r'\s*>\s*([0-9۰-۹]+)\s+(.*)', l)
-        if m: T.setdefault(int(m.group(1).translate(FA)), []).append(m.group(2))
+        if not m: continue
+        n, rest = int(m.group(1).translate(FA)), m.group(2)
+        while True:  # سطرِ چندآیه‌ای: «… ۲ …، ۳ …» را به آیه‌ها بشکن
+            nxt = str(n + 1).translate(str.maketrans('0123456789', '۰۱۲۳۴۵۶۷۸۹'))
+            k = re.search(r'(?:^|[\s،.؛:»)\]])' + nxt + r'\s', rest)
+            if not k: break
+            T.setdefault(n, []).append(rest[:k.start()]); rest = rest[k.end():]; n += 1
+        T.setdefault(n, []).append(rest)
     return {a: ' '.join(v) for a, v in T.items()}
 
 def check(text, sura, U, warn=None):
@@ -41,6 +48,7 @@ if __name__ == '__main__':
         assert check('> ۶۱ سبزی‌اش', 2, U) == [(61, ['بَقْل'])]
         assert check('> ۶۱ «بقل»ش [ناشناخته]', 2, U) == []
         assert check('> ۶۰ هر چه', 2, U) == []
+        assert check('> ۶۰ «بقل» [ناشناخته]، ۶۱ سبزی', 2, U) == [(61, ['بَقْل'])]
         print('ok'); sys.exit()
     U = unknown_lemmas()
     w = []; e = check(open(sys.argv[1]).read(), int(sys.argv[2]), U, w)

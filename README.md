@@ -6,8 +6,8 @@
 
 ## وضعِ کار
 
-- خوانده‌شده: سوره‌های ۱ تا ۱۳، ۲۴، ۷۰، و ۹۸ تا ۱۱۴.
-- مانده: **۸۲ سوره**، از ۱۴ تا ۹۷ (جز ۲۴ و ۷۰). جدول: [method/readings/PROGRESS.md](method/readings/PROGRESS.md)
+- خوانده‌شده: سوره‌های ۱ تا ۲۰، ۲۴، ۷۰، و ۹۸ تا ۱۱۴ (۳۹ سوره).
+- مانده: **۷۵ سوره**، از ۲۱ تا ۹۷ (جز ۲۴ و ۷۰). جدول: [method/readings/PROGRESS.md](method/readings/PROGRESS.md)
 - یافته‌ها به زبانِ ساده: [method/readings/README.md](method/readings/README.md)
 - واژه‌نامهٔ سنجیده (خروجیِ اصلی): [method/quran-lexicon.md](method/quran-lexicon.md)
 

@@ -33,7 +33,7 @@ for l in open(M / 'fix/morphology.txt', encoding='utf-8'):
     if 'PRON' in feat and 'SUFF' in feat: SUFF[sa] = feat.split('|')[-1]
     elif m and not feat.startswith(('DET', 'CONJ', 'REM', 'RSLT', 'SUP', 'CIRC')):
         TOK.append((*sa, nf(m.group(1)), feat))
-    if not (m and (r or 'PN|' in feat)): continue
+    if not (m and (r or feat.startswith(('PN|', 'LEM:', 'NV|')))): continue  # بی‌ریشه: نامِ خاص، اسمِ ساده (ويل، تابوت، سندس)، اسمِ فعل (هيهات)
     s, a = map(int, loc.split(':')[:2]); lem = nf(m.group(1)); root = r.group(1) if r else ''
     e = LEM[lem]; e['root'] = root; e['verses'].add((s, a)); e['tok'] += 1; e['pos'][pos] += 1
     if root: ROOTV[root].add((s, a))
