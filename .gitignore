@@ -18,3 +18,8 @@ method/ext/semitic/
 method/ext/qiraat/*.jsonl
 method/ext/coranicum/
 method/ext/kitabe/
+method/ext/gardiner/*.pdf
+method/ext/gardiner/png/
+method/ext/nahw.sqlite
+method/ext/tarjome.sqlite
+method/ext/control/

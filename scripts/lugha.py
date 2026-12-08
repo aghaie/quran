@@ -5,7 +5,12 @@
      sem = سامی: Zenodo + سریانی (Payne Smith) + آرامی (Jastrow) + گعز (Dillmann)
      lane = Lane (لسان، تاج، صحاح…)؛ shir = بیت‌های شعرِ پیش از اسلام (مفضلیات، اصمعیات، معلقات)
      kitabe = کتیبه‌های صفائی (عربیِ شمالیِ کهن، پیش از اسلام؛ OCIANA 2017)
-  lugha.py harf <حرف>      معانیِ حرف: الجنی الدانی و مغنی (اول سرشماریِ معناها)؛ --full متنِ کامل
+     misri = مصریِ میانه: واژه‌های هم‌حرف در واژه‌نامهٔ گاردینر (scripts/gardiner.py -a)
+  lugha.py kutub <ریشه>     هفت لغت‌نامهٔ دیگر (OpenITI): تهذیب، جمهره، صحاح، أساس، نهایه، لسان، تاج؛ یا یکی: lugha.py lisan <ریشه>
+     (صحاح، لسان و تاج از العین و تهذیب نقل می‌کنند: با هم یک گواه‌اند، نه سه)
+  lugha.py gharib <واژه>    واژه در کهن‌ترین کتاب‌های غریب و معانیِ قرآن (مسائل نافع، زید، فرّاء، ابوعبیده، اخفش، ابن‌قتیبه، زجّاج، سجستانی، اللغات، وجوه) و المحکم و المخصص
+     این‌ها زبان‌شناس‌اند ولی از قرآن اثر گرفته‌اند: میانِ لغت و تفسیر
+  lugha.py harf <حرف>     معانیِ حرف: الجنی الدانی و مغنی (اول سرشماریِ معناها)؛ --full متنِ کامل
   lugha.py farq <واژه>     فروقِ عسکری: سرفصل‌هایی که واژه در آن‌هاست، با متن
   lugha.py loan <واژه>     وام‌واژه بودن از دیدِ ویکی‌واژه
   lugha.py cover           پوششِ هر منبع روی ریشه‌های قرآن
@@ -25,7 +30,52 @@ BOOKS = {
  'mughni': ('مغنی اللبیب، ابن‌هشام (م ۷۶۱)', '0775AH/HEAD/data/0761JamalDinIbnHisham/0761JamalDinIbnHisham.MughniLabib/0761JamalDinIbnHisham.MughniLabib.Shia003952Vols-ara1'),
  'furuq': ('الفروق اللغویة، ابوهلال عسکری (م حدود ۳۹۵)', '0400AH/HEAD/data/0395AbuHilalCaskari/0395AbuHilalCaskari.FuruqLughawiyya/0395AbuHilalCaskari.FuruqLughawiyya.Shamela0010414-ara1'),
 }
-CSV_URL = 'https://zenodo.org/api/records/14160276/files/SemiticRootDerivations.csv/content'
+# کتاب‌های افزودهٔ OpenITI در method/ext/lugha/oi/ (نامِ فایل = آخرین بخشِ مسیر). نام: (برچسب، مسیر، الگوی سرواژه؛ None = فقط جست‌وجوی واژه یا بیت)
+OIX = {
+ 'tahdhib': ('تهذیب اللغة، ازهری (م ۳۷۰)', '0375AH/HEAD/data/0370AbuMansurAzhari/0370AbuMansurAzhari.TahdhibLugha/0370AbuMansurAzhari.TahdhibLugha.JK007040-ara1', r'# ([ء-ي]{2,5}) :'),
+ 'jamhara': ('جمهرة اللغة، ابن‌درید (م ۳۲۱)', '0325AH/HEAD/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.JamharatLugha/0321IbnDuraydAzdi.JamharatLugha.JK007100-ara1', r'#? ?(?:\| \( |\[ )((?:[ء-ي] ?){2,5}?) ?[)\]]'),
+ 'sihah': ('الصحاح، جوهری (م ۳۹۳)', '0400AH/HEAD/data/0393IbnHammadJawhari/0393IbnHammadJawhari.SihahTajLugha/0393IbnHammadJawhari.SihahTajLugha.Masaha000955Vols-ara1', r'# ([ء-ي]{2,5})\s*$'),
+ 'asas': ('أساس البلاغة، زمخشری (م ۵۳۸): معنای اصلی جدا از مجاز', '0550AH/HEAD/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.AsasBalagha/0538JarAllahZamakhshari.AsasBalagha.JK007032-ara1', r'# ([ء-ي]{2,5})\s*$'),
+ 'nihaya': ('النهایة فی غریب الحدیث، ابن‌اثیر (م ۶۰۶): واژه در حدیث', '0625AH/HEAD/data/0606IbnAthirMajdDin/0606IbnAthirMajdDin.NihayaFiGharib/0606IbnAthirMajdDin.NihayaFiGharib.Shamela0023691-ara1', r'### \| \(([ء-ي]{2,6})\)'),
+ 'lisan': ('لسان العرب، ابن‌منظور (م ۷۱۱): گردآوری', '0725AH/HEAD/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.LisanCarab/0711IbnManzurIfriqi.LisanCarab.Shamela0001687-ara1.mARkdown', r'### \$ ([ء-ي]{2,6}):'),
+ 'taj': ('تاج العروس، زبیدی (م ۱۲۰۵): گردآوری', '1225AH/HEAD/data/1205MurtadaZabidi/1205MurtadaZabidi.TajCarus/1205MurtadaZabidi.TajCarus.JK007140-ara1', r'# \| ?[(\[]? ?((?:[ء-ي] ?){2,6})[)\]]? ?\s*$'),
+ # غریب و معانیِ قرآن و لغت‌نامه‌های بی‌سرواژهٔ ریشه‌ای: فقط `gharib <واژه>`
+ 'muhkam': ('المحکم، ابن‌سیده (م ۴۵۸)', '0475AH/HEAD/data/0458IbnSidaMursi/0458IbnSidaMursi.MuhkamWaMuhit/0458IbnSidaMursi.MuhkamWaMuhit.JK006962-ara1', None),
+ 'mukhassas': ('المخصص، ابن‌سیده (م ۴۵۸): موضوعی', '0475AH/HEAD/data/0458IbnSidaMursi/0458IbnSidaMursi.Mukhassas/0458IbnSidaMursi.Mukhassas.JK000849-ara1', None),
+ 'nafi': ('مسائل نافع بن الأزرق، منسوب به ابن‌عباس: واژه با بیت', '0075AH/HEAD/data/0068CabdAllahIbnCabbas/0068CabdAllahIbnCabbas.GharibQuran/0068CabdAllahIbnCabbas.GharibQuran.Shamela0023622-ara1', None),
+ 'zayd': ('غریب القرآن، منسوب به زید بن علی (م ۱۲۲)', '0125AH/HEAD/data/0122ZaydIbnCali/0122ZaydIbnCali.TafsirGharibQuran/0122ZaydIbnCali.TafsirGharibQuran.Zaydiyya0000297-ara1', None),
+ 'farra': ('معانی القرآن، فرّاء (م ۲۰۷): گویشِ قبیله‌ها', '0225AH/HEAD/data/0207IbnZiyadFarra/0207IbnZiyadFarra.MacaniQuran/0207IbnZiyadFarra.MacaniQuran.Shamela0023634-ara1', None),
+ 'majaz': ('مجاز القرآن، ابوعبیده (م ۲۰۹): واژه با شعر', '0225AH/HEAD/data/0209AbuCubayda/0209AbuCubayda.MajazQuran/0209AbuCubayda.MajazQuran.JK010146-ara1', None),
+ 'akhfash': ('معانی القرآن، اخفش (م ۲۱۵)', '0225AH/HEAD/data/0215AkhfashAwsat/0215AkhfashAwsat.MacaniQuran/0215AkhfashAwsat.MacaniQuran.Shamela0022371-ara1', None),
+ 'qutayba': ('غریب القرآن، ابن‌قتیبه (م ۲۷۶)', '0300AH/HEAD/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.GharibQuran/0276IbnQutaybaDinawari.GharibQuran.Shamela0003259-ara1', None),
+ 'zajjaj': ('معانی القرآن وإعرابه، زجّاج (م ۳۱۱)', '0325AH/HEAD/data/0311IbnSariZajjaj/0311IbnSariZajjaj.MacaniQuran/0311IbnSariZajjaj.MacaniQuran.Shamela0000922-ara1', None),
+ 'sijistani': ('نزهة القلوب، سجستانی (م ۳۳۰)', '0350AH/HEAD/data/0330IbnCuzayzSijistani/0330IbnCuzayzSijistani.GharibQuran/0330IbnCuzayzSijistani.GharibQuran.Tafsir02105-ara1', None),
+ 'lughat': ('اللغات فی القرآن، ابن‌حسنون (م ۳۸۶): واژه به گویشِ کدام قبیله', '0400AH/HEAD/data/0386IbnHasnunMuqri/0386IbnHasnunMuqri.LughatFiQuran/0386IbnHasnunMuqri.LughatFiQuran.Shamela0009598-ara1', None),
+ 'wujuh': ('الوجوه والنظائر، ابوهلال عسکری (م ۳۹۵)', '0400AH/HEAD/data/0395AbuHilalCaskari/0395AbuHilalCaskari.WujuhWaNazair/0395AbuHilalCaskari.WujuhWaNazair.Shamela0037586-ara1', None),
+ 'damghani': ('قاموس القرآن (الوجوه والنظائر)، دامغانی (م ۴۷۸)', '0500AH/HEAD/data/0478IbnMuhammadDamghani/0478IbnMuhammadDamghani.QamusQuran/0478IbnMuhammadDamghani.QamusQuran.ShamAY0034085-ara1', None),
+ 'nuzha': ('نزهة الأعین النواظر، ابن‌جوزی (م ۵۹۷)', '0600AH/HEAD/data/0597IbnJawzi/0597IbnJawzi.NuzhatAcyun/0597IbnJawzi.NuzhatAcyun.JK007134-ara1', None),
+ # دیوان‌ها: در `shir`
+ 'imru': ('دیوانِ امرؤالقیس', '0025AH/HEAD/data/0001ImruQaysIbnHujr/0001ImruQaysIbnHujr.Diwan/0001ImruQaysIbnHujr.Diwan.JK007512-ara1', None),
+ 'nabigha': ('دیوانِ نابغهٔ ذبیانی', '0025AH/HEAD/data/0001NabighaDhubyani/0001NabighaDhubyani.Diwan/0001NabighaDhubyani.Diwan.JK007511-ara1', None),
+ 'tarafa': ('دیوانِ طرفه', '0025AH/HEAD/data/0001TarafaIbnCabd/0001TarafaIbnCabd.Diwan/0001TarafaIbnCabd.Diwan.JK007518-ara2', None),
+ 'zuhayr': ('دیوانِ زهیر', '0025AH/HEAD/data/0001ZuhayrIbnAbiSulma/0001ZuhayrIbnAbiSulma.Diwan/0001ZuhayrIbnAbiSulma.Diwan.JK007516-ara1', None),
+ 'antara': ('دیوانِ عنتره', '0025AH/HEAD/data/0001CantaraIbnShaddad/0001CantaraIbnShaddad.Diwan/0001CantaraIbnShaddad.Diwan.JK007526-ara1', None),
+ 'amr': ('دیوانِ عمرو بن کلثوم', '0025AH/HEAD/data/0001CamrIbnKulthum/0001CamrIbnKulthum.Diwan/0001CamrIbnKulthum.Diwan.JK007524-ara1', None),
+ 'harith': ('دیوانِ حارث بن حلزه', '0025AH/HEAD/data/0001HarithIbnHilliza/0001HarithIbnHilliza.Diwan/0001HarithIbnHilliza.Diwan.JK007505-ara1', None),
+ 'taabbata': ('دیوانِ تأبط شرا', '0025AH/HEAD/data/0001TaabbataSharran/0001TaabbataSharran.Diwan/0001TaabbataSharran.Diwan.JK007513-ara1', None),
+ 'acsha': ('دیوانِ اعشی', '0025AH/HEAD/data/0007MaymunIbnQaysAcsha/0007MaymunIbnQaysAcsha.Diwan/0007MaymunIbnQaysAcsha.Diwan.JK007503-ara1.completed', None),
+ 'hudhali': ('دیوانِ هذلیان', '0725AH/HEAD/data/0725Anonymous/0725Anonymous.DiwanHudhaliyyin/0725Anonymous.DiwanHudhaliyyin.Sham19Y0017904-ara1', None),
+ 'jamharat-ashcar': ('جمهرة أشعار العرب، قرشی', '0175AH/HEAD/data/0170AbuZaydQurashi/0170AbuZaydQurashi.JamharatAshcarCarab/0170AbuZaydQurashi.JamharatAshcarCarab.JK006912-ara1', None),
+ 'labid': ('دیوانِ لبید (مخضرم: پیش و پس از اسلام)', '0050AH/HEAD/data/0041LabidIbnRabica/0041LabidIbnRabica.Diwan/0041LabidIbnRabica.Diwan.JK007538-ara2', None),
+ 'khansa': ('دیوانِ خنساء (مخضرم)', '0025AH/HEAD/data/0024TumadirBinCamrKhansa/0024TumadirBinCamrKhansa.Diwan/0024TumadirBinCamrKhansa.Diwan.JK007532-ara1', None),
+ 'kacb': ('دیوانِ کعب بن زهیر (مخضرم)', '0050AH/HEAD/data/0026KacbIbnZuhayr/0026KacbIbnZuhayr.Diwan/0026KacbIbnZuhayr.Diwan.JK007537-ara1', None),
+ 'hassan': ('دیوانِ حسان بن ثابت (مخضرم؛ شعرِ اسلامی‌اش از قرآن اثر گرفته)', '0075AH/HEAD/data/0054HassanIbnThabit/0054HassanIbnThabit.Diwan/0054HassanIbnThabit.Diwan.JK007534-ara1', None),
+}
+DICTS = [b for b, v in OIX.items() if v[2]]
+GHARIB = ['nafi', 'zayd', 'farra', 'majaz', 'akhfash', 'qutayba', 'zajjaj', 'sijistani', 'lughat', 'wujuh', 'damghani', 'nuzha', 'muhkam', 'mukhassas']
+def path(b): return D + 'oi/' + OIX[b][1].rsplit('/', 1)[1] if b in OIX else D + b + '.txt'
+def label(b): return (OIX.get(b) or BOOKS[b])[0]
+CSV_URL ='https://zenodo.org/api/records/14160276/files/SemiticRootDerivations.csv/content'
 LOAN_FROM = ['Aramaic', 'Classical Syriac', 'Imperial Aramaic', 'Nabataean Aramaic', 'Old Aramaic', "Ge'ez", 'Hebrew', 'Biblical Hebrew',
  'Old South Arabian', 'Akkadian', 'Middle Persian', 'Old Persian', 'Parthian', 'Middle Iranian languages', 'Iranian languages',
  'Ancient Greek', 'Koine Greek', 'Latin', 'Coptic', 'Egyptian', 'Northwest Semitic languages', 'Phoenician', 'Sanskrit']
@@ -48,7 +98,7 @@ def flag(t): return '\n'.join(('⟦ق⟧ ' if QUR.search(s) else '') + s for s i
 _c = {}
 def raw(b):
     if b not in _c:
-        p = D + b + '.txt'
+        p = path(b)
         if not os.path.exists(p): sys.exit(f'{p} نیست؛ اول: python3 scripts/lugha.py fetch')
         _c[b] = open(p, encoding='utf8').read().split('#META#Header#End#')[1].split('\n')
     return _c[b]
@@ -59,6 +109,14 @@ def book(b):
     out, head, buf = [], None, []
     def push():
         if head and (t := clean(buf)): out.append((head, t))
+    if b in OIX:   # سرواژه با الگوی هر کتاب؛ سرفصلِ دیگرِ ### مدخل را می‌بندد
+        rx = re.compile(OIX[b][2])
+        for l in raw(b):
+            m = rx.match(l)
+            if m and not (b == 'tahdhib' and (m[1] in AYN_STOP or (len(m[1]) > 3 and m[1][0] in 'وف'))): push(); head, buf = m[1].replace(' ', ''), ['# ' + l[m.end():]]
+            elif l.startswith('### '): push(); head, buf = None, []
+            else: buf.append(l)
+        push(); _c['e', b] = out; return out
     for l in raw(b):
         h = re.sub(r'ms\d+', '', l[5:]).strip(' |') if l.startswith('### ') else None
         if b == 'ayn':
@@ -163,23 +221,36 @@ def qroots():
     return c
 def cover():
     q = qroots(); n = len(q); N = sum(q.values()); print(f'ریشه‌های قرآن (QAC): {n}، {N} واژه')
-    for b in ('maqayis', 'ayn', 'raghib'):
+    for b in ('maqayis', 'ayn', 'raghib', *DICTS):
         ex = {key(h) for h, _ in book(b)}; lo = {loose(h) for h, _ in book(b)}
         a = [r for r in q if key(r) in ex]; z = [r for r in q if key(r) not in ex and loose(r) in lo]
         print(f'{b}: دقیق {len(a)}، با کلیدِ معتل {len(z)}، نیست {n-len(a)-len(z)}؛ مدخل‌های کتاب {len(book(b))}')
     s = {r: sem(r) for r in q}; h = [r for r in q if s[r]]; ar = [r for r in h if any('عربی در داده:' in x or '؛ ar ' in x or '  ar ' in x for x in s[r])]
     print(f'سامی: {len(h)} ریشه هم‌حرف ({sum(q[r] for r in h)*100//N}٪ واژه‌ها)؛ با واژهٔ عربیِ ثبت‌شده در خودِ داده {len(ar)}')
     print(f"وام‌واژهٔ ادعاشده در میانِ لِم‌های قرآن: {len(wik()['loan'])}")
-SHIR = {'mufaddaliyyat': 'مفضلیات (ضبی، م ۱۶۸)', 'asmaciyyat': 'اصمعیات (م ۲۱۶)', 'muallaqat-anbari': 'معلقات، شرحِ ابن‌انباری (م ۳۲۸)'}
+SHIR = {'mufaddaliyyat': 'مفضلیات (ضبی، م ۱۶۸)', 'asmaciyyat': 'اصمعیات (م ۲۱۶)', 'muallaqat-anbari': 'معلقات، شرحِ ابن‌انباری (م ۳۲۸)',
+        **{b: OIX[b][0] for b in ('imru', 'nabigha', 'tarafa', 'zuhayr', 'antara', 'amr', 'harith', 'taabbata', 'acsha', 'hudhali', 'jamharat-ashcar', 'labid', 'khansa', 'kacb', 'hassan')}}
+PRE = '^(وال|فال|بال|كال|لل|ال|و|ف|ب|ل|ك)'
+def gharib(w):
+    """سطرهایی که خودِ واژه (با پیشوند یا «ال») در آن‌هاست، در کتاب‌های غریب و معانیِ قرآن و المحکم و المخصص."""
+    f = {nh(w), nh('ال' + w)}; out = {}
+    for b in GHARIB:
+        if not os.path.exists(path(b)): continue
+        L = raw(b); out[b] = [clean([L[i], *(x for x in L[i+1:i+3] if x[:2] == '~~')]) for i, l in enumerate(L)
+                              if l[:2] in ('# ', '~~') and any(x in f or re.sub(PRE, '', x) in f for x in re.findall('[ء-ي]+', nh(l)))]
+    return out
+def show_gharib(w, n=4):
+    for b, x in gharib(w).items():
+        print(f'\n## {label(b)}: {len(x)}'); print('\n'.join('• ' + flag(y[:400]).replace('\n', ' ') for y in x[:n]) or 'نیست'); x[n:] and print(f'… +{len(x)-n} (--full)')
 def shir(r):
     """فقط سطرِ بیت (دارای ... یا %~%)، نه شرحِ شارح. صورت‌ها: پیشوندِ حرف/فعل، حرفِ علّه میانِ ریشه، پسوندِ کوتاه. ponytail: الگوی تقریبی، نه صرف؛ هم جا می‌اندازد هم بی‌ربط می‌آورد."""
     W = '[اويىءأإآئؤ]{0,2}'; rx = re.compile('[يتنامس]{0,2}' + W.join(re.escape(c) for c in nh(r).replace('ء', 'ا')) + '[اويىةتهكنم]{0,3}')
     out = []
     for b, name in SHIR.items():
-        p = D + b + '.txt'
+        p = path(b)
         if not os.path.exists(p): continue
         for i, l in enumerate(open(p, encoding='utf8'), 1):
-            if ('...' in l or '%~%' in l) and any(rx.fullmatch(w) or rx.fullmatch(re.sub('^(وال|فال|بال|كال|لل|ال|و|ف|ب|ل|ك)', '', w)) for w in re.findall('[ء-ي]+', nh(l))):
+            if ('...' in l or '%' in l) and any(rx.fullmatch(w) or rx.fullmatch(re.sub('^(وال|فال|بال|كال|لل|ال|و|ف|ب|ل|ك)', '', w)) for w in re.findall('[ء-ي]+', nh(l))):
                 out.append(f"{name}:{i}  {re.sub(r'[#%~()]+|ms\d+', ' ', l).strip()}")
     return out
 def sami3(r):
@@ -197,8 +268,15 @@ def show_shir(r, n=12):
 def show_kitabe(r, n=6):
     sys.path.insert(0, os.path.join(ROOT, 'scripts')); import kitabe
     if not os.path.exists(kitabe.D + 'ociana-safaitic-2017.txt'): return print('\n## کتیبهٔ صفائی: داده نیست (method/ext/README.md)')
+    if os.path.exists(kitabe.DIANA):
+        E, t = kitabe.lex(r); b = '\n\n'.join(f'[{h}] {x}' for h, x in E); print(f'\n## واژه‌نامهٔ صفائی DIANA، Al-Jallad 2026 ({t}؛ شاهد، نه داور)')
+        print((b[:1200] + (f'… (scripts/kitabe.py lex {r})' if len(b) > 1200 else '')) if b else 'این ریشه در واژه‌نامه نیست')
     x, tr = kitabe.by_root(r); print(f'\n## کتیبهٔ صفائی، پیش از اسلام ({tr}: {len(x)}؛ بیشترشان نامِ خاص‌اند؛ ترجمه برداشتِ ویراستار است)')
     print('\n'.join(f'{y[1]}: {y[2]}\n   {y[3][:200]}' for y in x[:n]) or 'نیست'); x[n:] and print(f'… +{len(x)-n} (scripts/kitabe.py)')
+def show_misri(r, n=8):
+    sys.path.insert(0, os.path.join(ROOT, 'scripts')); import gardiner
+    x = gardiner.arabic(r); print(f'\n## مصریِ میانه، واژه‌نامهٔ گاردینر ({len(x)}؛ هم‌حرفیِ تقریبی، نه هم‌ریشگی یا وام؛ ح/خ/ه را جدا بخوان)')
+    print('\n'.join(f'pdf {p} · {h}: {l[:180]}' for p, _, h, l in x[:n]) or 'واژهٔ هم‌حرفی نیست'); x[n:] and print(f'… +{len(x)-n} (scripts/gardiner.py -a {r})')
 def show_lane(r, n):
     x = lane(r, n); print(f'\n## Lane ({len(x)} مدخل؛ Bd، Jel، Ksh = تفسیر)'); print('\n'.join(f'[{w}] {t}' for w, t in x[:4]) or 'مدخل ندارد'); x[4:] and print(f'… +{len(x)-4} (method/ext/lane.py)')
 def test():
@@ -211,6 +289,11 @@ def test():
     import semitic; assert semitic.peshitta('زكو')[0] > 50
     import kitabe; assert any('ḏbḥ' in y[2] for y in kitabe.by_root('ذبح')[0])
     assert any('شغفت' in x for x in shir('شغف')) and any(x for n, x in sami3('كتب') if 'Payne' in n) and lane('ذبح', 200)
+    for b, r, s in (('lisan', 'رحم', 'الرحمة'), ('taj', 'كتب', 'الكتاب'), ('sihah', 'هوأ', 'هوء'), ('asas', 'بيع', 'باع'), ('jamhara', 'ذمم', 'الذم'), ('nihaya', 'بدو', 'البدو'), ('tahdhib', 'هجع', 'نومة')):
+        assert has(b, r, s), (b, r)
+    assert any(x.startswith('دیوانِ اعشی') for x in shir('خمر')), 'دیوان‌ها در shir'
+    assert gharib('الصمد')['majaz'] and gharib('الصمد')['farra']
+    import gardiner; assert any(h == 'srḫ' for *_, h, _ in gardiner.arabic('صرح'))
     assert ps2ar('ḏbḥ') == 'ذبح' and ps2ar('šlm') == 'سلم' and ps2ar('raḥim-') == 'رحم' and ps2ar('kpr') == 'كفر'
     assert any('sacrifice' in x for x in sem('ذبح')) and any('womb' in x for x in sem('رحم')) and loan('قسيس')
     for h in 'ب ل و إن أن ما من لو لعل حتى قد لا'.split():
@@ -249,6 +332,9 @@ def fetch():
     os.makedirs(D, exist_ok=True)
     for b, (_, u) in BOOKS.items():
         if not os.path.exists(D + b + '.txt'): open(D + b + '.txt', 'wb').write(get(OI + u)); print(b)
+    os.makedirs(D + 'oi', exist_ok=True)
+    for b, (_, u, _) in OIX.items():   # اگر GitHub از این دستگاه کند بود: لینک‌ها در oi/links.txt، دستی بگیر و در oi/ بگذار
+        if not os.path.exists(path(b)): open(path(b), 'wb').write(get(OI + u)); print(b)
     if not os.path.exists(D + 'semitic-zenodo.csv'): open(D + 'semitic-zenodo.csv', 'wb').write(get(CSV_URL))
     lem = {key(m[1]) for l in open(ROOT + '/method/fix/morphology.txt', encoding='utf8') if (m := re.search(r'LEM:([^|\s]+)', l))}
     src = {}
@@ -268,7 +354,7 @@ def fetch():
     print('wiktionary:', len(loans), 'loan,', len(kog), 'kogan')
 
 def show(b, r, n=2600):
-    x, ap = entry(b, r); print(f'\n## {BOOKS[b][0]}')
+    x, ap = entry(b, r); print(f'\n## {label(b)}')
     if not x: print('مدخل ندارد')
     for h, t in x: print(f'[{ap}{h}]\n' + flag(t[:n]) + (f'\n… (+{len(t)-n} نویسه؛ --full)' if len(t) > n else ''))
 def main(a):
@@ -276,10 +362,15 @@ def main(a):
     if not a: return print(__doc__)
     c = a[0]
     if c in ('test', 'fetch', 'cover'): return globals()[c]()
-    if c in ('maqayis', 'ayn', 'raghib'): return show(c, a[1], n)
+    if c in ('maqayis', 'ayn', 'raghib', *DICTS): return show(c, a[1], n)
+    if c == 'kutub':
+        for b in DICTS: show(b, a[1], 10**9 if full else 900)
+        return
+    if c == 'gharib': return show_gharib(a[1], 10**6 if full else 4)
     if c == 'lane': return show_lane(a[1], n)
     if c == 'shir': return show_shir(a[1], 10**6 if full else 12)
     if c == 'kitabe': return show_kitabe(a[1], 10**6 if full else 20)
+    if c == 'misri': return show_misri(a[1], 10**6 if full else 30)
     if c == 'harf':
         for b in ('jana', 'mughni'):
             t = harf(b, a[1]); print(f'\n## {BOOKS[b][0]}: {a[1]} ({len(t)} نویسه)')
@@ -293,7 +384,7 @@ def main(a):
             elif on and not l.startswith('# PageV'): print(clean([l]))
         return None if hit else print('سرفصلی ندارد')
     r = a[1] if c in ('sem', 'loan') else c
-    if c not in ('sem', 'loan'): show('maqayis', r, n); show('ayn', r, n); show_lane(r, min(n, 1500)); show_shir(r); show_kitabe(r)
+    if c not in ('sem', 'loan'): show('maqayis', r, n); show('ayn', r, n); show_lane(r, min(n, 1500)); show_shir(r); show_kitabe(r); show_misri(r)
     if c != 'loan': show_sem(r)
     if c != 'sem':
         print('\n## وام‌واژه (بیرون از قرآن؛ ادعای ویکی‌واژه)')

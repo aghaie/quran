@@ -39,8 +39,8 @@ for l in open(M / 'fix/morphology.txt', encoding='utf-8'):
     if root: ROOTV[root].add((s, a))
     SURA[s][lem] += 1; SV[(s, a)][lem] += 1
 
-def verdicts():
-    V = [json.loads(l) for l in open(M / 'mizan/verdicts.jsonl', encoding='utf-8') if l.strip()]
+def verdicts(lines=None):  # lines: نسخهٔ دیگری از verdicts.jsonl (progress.py از تاریخچهٔ git)
+    V = [json.loads(l) for l in (lines or open(M / 'mizan/verdicts.jsonl', encoding='utf-8')) if l.strip()]
     by_lem, by_root = collections.defaultdict(list), collections.defaultdict(list)
     for v in V:
         if v['label'] in ('رد', 'بیرون از قرآن') or v.get('scope') != 'عام' or v['by'] != 'میزان': continue
